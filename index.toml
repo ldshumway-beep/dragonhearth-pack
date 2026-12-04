@@ -115,6 +115,11 @@ hash = "b1b9af0b680c05ace861818e20626091ec9cb1b4c2e599a5a676d8ed90b7bfd6"
 metafile = true
 
 [[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "f6acaf28be677f53700772c6bcc5ad65cfdf81ca9e19bad2ee4bd19d64cba36f"
+metafile = true
+
+[[files]]
 file = "mods/caravan-1-0-4.pw.toml"
 hash = "617787b4e2110db177197d72f25b79b2d5eaba078a66ba5f675e612377881d60"
 metafile = true
@@ -160,8 +165,18 @@ hash = "36e3a7b1d51ef9233c876503640df97845ff9536c313967faa0e715a2ff17af8"
 metafile = true
 
 [[files]]
+file = "mods/comforts.pw.toml"
+hash = "b144fbfc967f79dfaee166ff3c0bb4cbaf48f08f450b92bccd9059f7b0025de5"
+metafile = true
+
+[[files]]
 file = "mods/corpse-neoforge-1-21-1-1-1-22.pw.toml"
 hash = "09e335cbd5ae084e5f647a3a14c167812bb0086585cb84236efc88385d3b3a7c"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "04c0442bb09be8451a187f253fc30956f7360fbbbc6a18a37ad589752bc0055d"
 metafile = true
 
 [[files]]
@@ -252,6 +267,21 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-7-0-3-neoforge.pw.toml"
 hash = "189525fb4a353b93fbf50f211ed5fce5dc7a3624fc1e8303cb94b1703a28253c"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "4f9cd0568314c0deef2da297d7dd437df439facd29d7188d89f567c71be79cf8"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "bfdeb9ea87c8fff5f396a7a75ab30ac2b1e0e9964da30f0cfc202a74acba995f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "b30ef5af1f00a2f4785b3c7074c1a92b115f02bf8cad6220d9a56b9ba4bd4923"
 metafile = true
 
 [[files]]
@@ -492,6 +522,11 @@ metafile = true
 [[files]]
 file = "mods/player-animation-lib-forge-2-0-4-1-21-1.pw.toml"
 hash = "5bcd0b22d4df3a9a84d6501090db4718e4ca62a60fcd8aad1f53967ac1c1d4bb"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "582eb87e28509e321ee8e003ec6680d6775d793305bb25b94c83e3a54436791d"
 metafile = true
 
 [[files]]
