@@ -18,6 +18,24 @@ file = "config/sparsestructures.json5"
 hash = "e432a76961369ce807d2ab5a25ae989311e526d3a08c27dd51d1541de5df2faf"
 
 [[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "e32dfc1a1dc9ae6699f54e1daaf41da518e5c329be2b327b80427c35b6a56055"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "8eb6d687e1f4dead1d1cda51d8a6d8221e0a5fb88ffbee48e97754c8eddd90a2"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "aaeea6b2f4468261cbd6c112e9a9e773a89979f2751e49b69a616d15fe995bb9"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "cc48b0108fecb1c40a84161cc49b18abf04deaab5b10fb6ccfdce9a28064473b"
+
+[[files]]
 file = "mods/addonslib-neoforge-1-21-1-1-14.pw.toml"
 hash = "5aada8bc70d126844dae9a1802a24ac91b285f05ad34d7276d2f205f75f9f24a"
 metafile = true
