@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/combat_roll/client.json5"
+hash = "5f5c3c0cfdcf590cc0f0b491e0de90e3bb028f0ca4cb7dbe56c5661a9145dd5c"
+
+[[files]]
 file = "config/paxi/datapacks/cascades-source-v1-0-4-1-1-21-x.pw.toml"
 hash = "38590303ec302deddc59bdd9610173df44d014604118297965d8d8350d7e6c43"
 metafile = true
