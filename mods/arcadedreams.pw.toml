@@ -1,0 +1,8 @@
+name = "Arcade Dreams"
+filename = "arcadedreams-neoforge-1.1.1+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8AA8VQsU/versions/1tbXwYq3/arcadedreams-neoforge-1.1.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "48b832bd654c9e14dc607a6cc3b94fd2ceeab55d"

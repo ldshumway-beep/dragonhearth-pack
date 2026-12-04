@@ -60,6 +60,11 @@ hash = "7f2aed44e2c1349ebe63f7ce0fdd0e2df511c83ca4bd9297d0e8faf2fd75f525"
 metafile = true
 
 [[files]]
+file = "mods/arcadedreams.pw.toml"
+hash = "b39346d298b8eaf437c72588782cd42a629b32b6c0fddbe5adba3bc216350684"
+metafile = true
+
+[[files]]
 file = "mods/architectury-13-0-12-neoforge.pw.toml"
 hash = "09a587af012aaf444805f098176fa5c4c41eb481015b29706165ba291efc7957"
 metafile = true
