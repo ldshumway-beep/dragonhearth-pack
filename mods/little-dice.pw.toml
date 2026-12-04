@@ -1,0 +1,8 @@
+name = "Little Dice"
+filename = "tharidia_littledice-0.1.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ks5FwANj/versions/G3vLD96Q/tharidia_littledice-0.1.2-beta.jar"
+hash-format = "sha1"
+hash = "58e3a01d5979d565fb70156d43bccc44e94b2262"

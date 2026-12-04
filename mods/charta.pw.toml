@@ -1,0 +1,8 @@
+name = "Charta"
+filename = "charta-neoforge-1.21.1-1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sFamPxlk/versions/cuOxTn8V/charta-neoforge-1.21.1-1.2.5.jar"
+hash-format = "sha1"
+hash = "8a86e06ff70316499d9d7ea6239b5ae645a733e9"

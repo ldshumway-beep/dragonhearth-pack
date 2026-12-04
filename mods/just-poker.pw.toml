@@ -1,0 +1,8 @@
+name = "Just Poker"
+filename = "just_poker-neoforge-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LJxszJoe/versions/URWAh1h9/just_poker-neoforge-1.21.1-1.3.1.jar"
+hash-format = "sha1"
+hash = "525d46ced878db6aa53e224c1e1a29291b7d8596"
