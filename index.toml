@@ -62,7 +62,7 @@ hash = "3b6e953cdca7978d8aa6f83545fe2b4dca3186d80712e9822fb4fac299602f99"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d89c2a19681d52043230396e12f71fd1ff88f748adea3b1a73502e5c722723ae"
+hash = "c240fd1670efcee0cacbed9942e5a9226578968d38bc151951349072b331e5bf"
 
 [[files]]
 file = "config/paxi/datapacks/cascades-source-v1-0-4-1-1-21-x.pw.toml"
