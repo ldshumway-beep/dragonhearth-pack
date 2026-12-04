@@ -1,0 +1,8 @@
+name = "Xaero's Vanilla GUI"
+filename = "Xaeros-Vanilla-GUI.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/JZpWpo9L/versions/VH0eqsYW/Xaero%27s%20Vanilla%20GUI.zip"
+hash-format = "sha1"
+hash = "58314c4ba06f33ef0c747878cbad9c93add12841"

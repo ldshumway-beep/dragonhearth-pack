@@ -1,0 +1,8 @@
+name = "Xaero's Map Frame (Frilled)"
+filename = "Xaeros-Map-Frame-Frilled.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KXiQUWqJ/versions/6JMFJNGW/%C2%A7eXaero%27s-Map-Frame-Frilled.zip"
+hash-format = "sha1"
+hash = "f8f378eb4304147e9ce320a11d891829cd4116b9"

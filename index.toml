@@ -18,18 +18,8 @@ file = "config/sparsestructures.json5"
 hash = "e432a76961369ce807d2ab5a25ae989311e526d3a08c27dd51d1541de5df2faf"
 
 [[files]]
-file = "config/xaero/minimap/profiles/default.cfg"
-hash = "e32dfc1a1dc9ae6699f54e1daaf41da518e5c329be2b327b80427c35b6a56055"
-preserve = true
-
-[[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
 hash = "8eb6d687e1f4dead1d1cda51d8a6d8221e0a5fb88ffbee48e97754c8eddd90a2"
-
-[[files]]
-file = "config/xaero/world-map/profiles/default.cfg"
-hash = "aaeea6b2f4468261cbd6c112e9a9e773a89979f2751e49b69a616d15fe995bb9"
-preserve = true
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
@@ -643,6 +633,16 @@ metafile = true
 [[files]]
 file = "mods/zeta-1-1-40.pw.toml"
 hash = "0bdf49f92448af23e82ea6c8f6bc4fb213b714faa4073a5a0a23f39517e7f811"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xaeros-map-frame-frilled.pw.toml"
+hash = "254f78a17d0fa734570140d557fd2b21123d8233e8c1490a57255e34b4bb570a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xaeros-vanilla-gui.pw.toml"
+hash = "ffd2f0ce1787705059cab53a73d6834d63759cda2270465fe0ebbca32f3dd0f6"
 metafile = true
 
 [[files]]
