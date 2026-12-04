@@ -1,0 +1,597 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explore"
+	group: "45EBC657E4161FBD"
+	icon: {
+		id: "minecraft:filled_map"
+	}
+	id: "2FF543B3ADE9F7D3"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "26A46434DE104177"
+			rewards: [
+				{
+					id: "1D533450B4C357DE"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+				{
+					id: "747418F5EAC93D9A"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "49EA791B3D658BE6"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26A46434DE104177"
+			]
+			id: "3E04F14D14883171"
+			rewards: [
+				{
+					count: 6
+					id: "3D20B47E7A43DD43"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6350AE93814CF0A4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_tavern"
+					criterion: ""
+					id: "68822F64947B4863"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3E04F14D14883171"
+			]
+			id: "3DFB805D3D8334AA"
+			rewards: [
+				{
+					id: "61E93AE743C162D0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/tavern_quest"
+					criterion: ""
+					id: "12F51AA892A663DE"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26A46434DE104177"
+			]
+			id: "294BD219DF2C9ACF"
+			rewards: [
+				{
+					id: "2DFE33B06665003A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_shrine"
+					criterion: ""
+					id: "28F8EF52C1C288FF"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"26A46434DE104177"
+			]
+			id: "67ACAB2C0EA070EE"
+			rewards: [
+				{
+					id: "7E58BBB98DAFEA9B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_swamp_village"
+					criterion: ""
+					id: "53BF7C276A25A3B8"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"294BD219DF2C9ACF"
+			]
+			id: "23188040ED180851"
+			rewards: [
+				{
+					id: "55CD81BBD0830C4E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/loot_illager_hideout"
+					criterion: ""
+					id: "504537D624E3406A"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"23188040ED180851"
+			]
+			id: "63136FEDB1DCAF3F"
+			rewards: [
+				{
+					id: "33A6B8173E7550D4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_illager_manor"
+					criterion: ""
+					id: "3195395B729F0F71"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"63136FEDB1DCAF3F"
+			]
+			id: "57560129A7F12188"
+			rewards: [
+				{
+					id: "268EAB9A7CC3F8E5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_illager_mansion"
+					criterion: ""
+					id: "395A025737157452"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"57560129A7F12188"
+			]
+			id: "2039193BCBFEF3E4"
+			rewards: [
+				{
+					id: "1AA6830ED59927AC"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "11168EB4F27FB14D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_all_illager_structures"
+					criterion: ""
+					id: "54CE21DC3705B621"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"294BD219DF2C9ACF"
+			]
+			id: "11E8C0A11EB2F8CE"
+			rewards: [
+				{
+					id: "1E17B16577384C63"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_lone_citadel"
+					criterion: ""
+					id: "6FC7BD0A562EEB49"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"67ACAB2C0EA070EE"
+			]
+			id: "5BE815945258B370"
+			rewards: [
+				{
+					id: "15CF81EA7A3410E3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_trident_trial_monument"
+					criterion: ""
+					id: "43E0DD591F542A37"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"26A46434DE104177"
+			]
+			id: "54606E040A37479D"
+			rewards: [
+				{
+					id: "2DAB16C9BAFA9EB8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_ancient_factory"
+					criterion: ""
+					id: "3C3A351EF6D3F907"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"54606E040A37479D"
+			]
+			id: "6D46D0F4C49460E9"
+			rewards: [
+				{
+					id: "22AC67EC2B295EF4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_cursed_pyramid"
+					criterion: ""
+					id: "4E65AA4FD8BF0D4D"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"54606E040A37479D"
+			]
+			id: "2C101FFF4D4B6240"
+			rewards: [
+				{
+					id: "19F39F02A468A8E0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_sunken_city"
+					criterion: ""
+					id: "2C4BDBDDE6F9CFD1"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"54606E040A37479D"
+			]
+			id: "727991A57FD53643"
+			rewards: [
+				{
+					id: "56B9500D20184C4D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_frosted_prison"
+					criterion: ""
+					id: "315F47290355E607"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2C101FFF4D4B6240"
+			]
+			id: "51D590D231EBBF4F"
+			rewards: [
+				{
+					id: "34598C8167C940AD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_acropolis"
+					criterion: ""
+					id: "110BEA4F3A8560BE"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"26A46434DE104177"
+			]
+			id: "1AAF4742E16DD8FD"
+			rewards: [
+				{
+					id: "1A6D484AE2987BCA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:nether/find_hamlet"
+					criterion: ""
+					id: "36F18A89AA7E06BF"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1AAF4742E16DD8FD"
+			]
+			id: "597CDE3ED9E23047"
+			rewards: [
+				{
+					id: "4EFCC8D0A705A80A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:nether/find_keep"
+					criterion: ""
+					id: "76ABB8ABFA0773D5"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"1AAF4742E16DD8FD"
+			]
+			id: "2BB2E6E21FB4DD52"
+			rewards: [
+				{
+					id: "464B5B3DE2595C22"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:nether/find_port"
+					criterion: ""
+					id: "10335E9D0B45E4B2"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"597CDE3ED9E23047"
+			]
+			id: "1130B45C3B2D4856"
+			rewards: [
+				{
+					id: "3F3F3D671B137EB9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_burning_arena"
+					criterion: ""
+					id: "58EC3AAE13CFA327"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"597CDE3ED9E23047"
+			]
+			id: "3F1B2DB383D1943C"
+			rewards: [
+				{
+					id: "168D444DFC014426"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_soul_black_smith"
+					criterion: ""
+					id: "26F6B7717115FC51"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"26A46434DE104177"
+			]
+			id: "1047347C6FAAF21C"
+			rewards: [
+				{
+					id: "4F40090ED16FC1EC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:end/find_end_castle"
+					criterion: ""
+					id: "10E1D1AC0A378830"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1047347C6FAAF21C"
+			]
+			id: "1BC51145C5DFE502"
+			rewards: [
+				{
+					id: "1E39A1B3A1307F44"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:end/find_end_ship"
+					criterion: ""
+					id: "2EADBE2F5D9B59B2"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 15.75d
+		}
+		{
+			dependencies: [
+				"1047347C6FAAF21C"
+			]
+			id: "167388B153F4CD5D"
+			rewards: [
+				{
+					id: "241D6DF22FEA560D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_ruined_citadel"
+					criterion: ""
+					id: "361264A65333D50C"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 17.5d
+		}
+	]
+}

@@ -1,0 +1,47 @@
+{
+	quest.1517414BA7A6FBA5.title: "Busy Hands"
+	quest.18C13B82EFBCBF87.title: "A Mild Breeze"
+	quest.1BEDA67A918D0085.quest_desc: [
+		"Goggles show how much stress your machines use. The wrench rotates and picks up Create blocks."
+	]
+	quest.1BEDA67A918D0085.title: "Kitted Out"
+	quest.228981B821776125.title: "Bonk!"
+	quest.2411373D75A42946.title: "Balanced Diet"
+	quest.24AEEAD2E16357C0.quest_desc: [
+		"Water wheels are the easiest first power source. Put one in flowing water."
+	]
+	quest.24AEEAD2E16357C0.title: "Harnessed Hydraulics"
+	quest.2654529C28B65E6C.title: "Artificial Intelligence"
+	quest.2E32978AE83FDDCF.quest_desc: [
+		"Fans blowing through fire smelt items, through lava blast them, through water wash them."
+	]
+	quest.2E32978AE83FDDCF.title: "Processing by Particle"
+	quest.364DA87F67D37232.quest_desc: [
+		"Trains need Sturdy Sheets for casings, tracks, a station, and a seat. Build two stations and a schedule for automatic travel."
+	]
+	quest.364DA87F67D37232.title: "All Aboard!"
+	quest.4372370B9910650B.title: "The Brass Age"
+	quest.446803847939906D.title: "Kelp Drive"
+	quest.4B7CC4C54CBEFF62.quest_desc: [
+		"Create is about building machines that move. Andesite Alloy (andesite + iron nuggets) is the first thing you need."
+		""
+		"Press W in JEI over any Create item, or hold W while hovering an item, to read its built-in guide (Ponder)."
+	]
+	quest.4B7CC4C54CBEFF62.quest_subtitle: "Machines made of gears"
+	quest.4B7CC4C54CBEFF62.title: "Welcome to Create"
+	quest.575B23D6BEB5999F.title: "Sentient Fireplace"
+	quest.5E1358C188F1AB15.title: "Pressure to Go"
+	quest.5E948EC177ED1310.title: "Wheels of Destruction"
+	quest.63BBB8FC52FAD13C.title: "Supercharged"
+	quest.650920590D2D7B79.title: "Real Alloys"
+	quest.6B4977482863C292.title: "Mixing It Up"
+	quest.6B9632A5C24CFFF6.title: "Complex Curiosities"
+	quest.6F7EDDA4AD1F397D.title: "Post Production"
+	quest.761BCE55A39A5A0A.title: "Embrace the Grind"
+	quest.76D457D25B4FF52E.quest_desc: [
+		"Glue blocks to a Mechanical Bearing or Piston, add drills or harvesters, and you have a moving farm or tunnel bore."
+	]
+	quest.76D457D25B4FF52E.title: "Moving with Purpose"
+	quest.78D4CC8949370377.title: "The Powerhouse"
+	quest.7F53C0207006965F.title: "The Andesite Age"
+}

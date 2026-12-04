@@ -1,0 +1,688 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "3CAE106B8DA521D5"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "42342087C3E31DF2"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4B7CC4C54CBEFF62"
+			rewards: [
+				{
+					count: 16
+					id: "777BE090093D3777"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "112E94FCAAA4F16A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "create:andesite_alloy"
+					criterion: ""
+					id: "295989A1940E8D9E"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B7CC4C54CBEFF62"
+			]
+			id: "1BEDA67A918D0085"
+			rewards: [
+				{
+					count: 16
+					id: "1611B819FEB69924"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "254F184746FAC394"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:wrench_goggles"
+					criterion: ""
+					id: "38DF040C09B61C85"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B7CC4C54CBEFF62"
+			]
+			id: "7F53C0207006965F"
+			rewards: [
+				{
+					count: 8
+					id: "50F4DD4C2ACCB2D0"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "64E229B0DCF57322"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:andesite_casing"
+					criterion: ""
+					id: "6A412B4BAFF5D750"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"7F53C0207006965F"
+			]
+			id: "24AEEAD2E16357C0"
+			rewards: [
+				{
+					count: 4
+					id: "28D726880E6BAEB4"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "4F43219B43F0F30B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:water_wheel"
+					criterion: ""
+					id: "429D1A97C9B4DAFD"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"24AEEAD2E16357C0"
+			]
+			id: "18C13B82EFBCBF87"
+			rewards: [
+				{
+					id: "37DC12354A226BB7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:windmill"
+					criterion: ""
+					id: "72A2FA5F2C4F3E79"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"24AEEAD2E16357C0"
+			]
+			id: "228981B821776125"
+			rewards: [
+				{
+					count: 8
+					id: "2A4AFD3B10F114AB"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "437869AD168D60C1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:mechanical_press"
+					criterion: ""
+					id: "288D987055A120E9"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"228981B821776125"
+			]
+			id: "6B4977482863C292"
+			rewards: [
+				{
+					id: "45C2452AF87965B8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:mechanical_mixer"
+					criterion: ""
+					id: "36C4BC7AFA283A41"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"24AEEAD2E16357C0"
+			]
+			id: "761BCE55A39A5A0A"
+			rewards: [
+				{
+					count: 8
+					id: "78962F100EAD4B53"
+					item: {
+						count: 1
+						id: "create:crushed_raw_zinc"
+					}
+					type: "item"
+				}
+				{
+					id: "3EB61A6E665017AC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:millstone"
+					criterion: ""
+					id: "5554C25AD705EBA2"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"761BCE55A39A5A0A"
+			]
+			id: "5E948EC177ED1310"
+			rewards: [
+				{
+					id: "689DDB2399AF0D0D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:crushing_wheel"
+					criterion: ""
+					id: "10D3A194E1CD90C2"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"7F53C0207006965F"
+			]
+			id: "446803847939906D"
+			rewards: [
+				{
+					id: "429B5A1FAAF3F127"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:belt"
+					criterion: ""
+					id: "451CB84C7A02C030"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"446803847939906D"
+			]
+			id: "2E32978AE83FDDCF"
+			rewards: [
+				{
+					id: "7709EACB8E4F4A76"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:fan_processing"
+					criterion: ""
+					id: "72EAE789F43090CE"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6B4977482863C292"
+			]
+			id: "575B23D6BEB5999F"
+			rewards: [
+				{
+					id: "652CD49E3971510F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:burner"
+					criterion: ""
+					id: "41587D33D875CE71"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"575B23D6BEB5999F"
+			]
+			id: "650920590D2D7B79"
+			rewards: [
+				{
+					count: 8
+					id: "42B6D5942EB20BAA"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5DD0448600BB5F62"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "create:brass"
+					criterion: ""
+					id: "631C0EB3EDD756AC"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"650920590D2D7B79"
+			]
+			id: "4372370B9910650B"
+			rewards: [
+				{
+					id: "62615352D1653025"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:brass_casing"
+					criterion: ""
+					id: "3F7FF57645674237"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"650920590D2D7B79"
+			]
+			id: "63BBB8FC52FAD13C"
+			rewards: [
+				{
+					count: 4
+					id: "3ED3CC60E5F1C8EB"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "200B74574A72D84D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:rose_quartz"
+					criterion: ""
+					id: "695296EB76F93D0E"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"4372370B9910650B"
+			]
+			id: "6B9632A5C24CFFF6"
+			rewards: [
+				{
+					count: 2
+					id: "23877992CB5CCD41"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "4345B5769024955C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:precision_mechanism"
+					criterion: ""
+					id: "147FD1D121B65D4A"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6B9632A5C24CFFF6"
+			]
+			id: "1517414BA7A6FBA5"
+			rewards: [
+				{
+					id: "6877A0CC4991126B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:mechanical_arm"
+					criterion: ""
+					id: "32DB79DCB40B1966"
+					type: "advancement"
+				}
+			]
+			x: 20.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6B9632A5C24CFFF6"
+			]
+			id: "2654529C28B65E6C"
+			rewards: [
+				{
+					id: "4B2B1D279BFF50E4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:deployer"
+					criterion: ""
+					id: "286A77E069B487C5"
+					type: "advancement"
+				}
+			]
+			x: 20.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"446803847939906D"
+			]
+			id: "76D457D25B4FF52E"
+			rewards: [
+				{
+					id: "1256547CE0E32F0D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:contraption_actors"
+					criterion: ""
+					id: "58DA7493616DE73D"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"650920590D2D7B79"
+			]
+			id: "78D4CC8949370377"
+			rewards: [
+				{
+					count: 4
+					id: "13588317853413A0"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "575DC0802F5575F5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "create:steam_engine"
+					criterion: ""
+					id: "7A0216C3784EEE97"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"78D4CC8949370377"
+			]
+			id: "364DA87F67D37232"
+			rewards: [
+				{
+					count: 64
+					id: "612A96CFFEE29E84"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					id: "4A9BB5E6FBFB65D7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "create:train"
+					criterion: ""
+					id: "36122F186C6CEAB2"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"78D4CC8949370377"
+			]
+			id: "5E1358C188F1AB15"
+			rewards: [
+				{
+					id: "553371C2E56BB313"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:backtank"
+					criterion: ""
+					id: "199660D36AFC76EB"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"6B9632A5C24CFFF6"
+			]
+			id: "6F7EDDA4AD1F397D"
+			rewards: [
+				{
+					count: 16
+					id: "23679B91DBAFCE65"
+					item: {
+						count: 1
+						id: "create:cardboard"
+					}
+					type: "item"
+				}
+				{
+					id: "4B020C3F7A9C333A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:packager"
+					criterion: ""
+					id: "3B1D34FAAC071267"
+					type: "advancement"
+				}
+			]
+			x: 20.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6B4977482863C292"
+			]
+			id: "2411373D75A42946"
+			rewards: [
+				{
+					count: 4
+					id: "39339FB275459091"
+					item: {
+						count: 1
+						id: "create:builders_tea"
+					}
+					type: "item"
+				}
+				{
+					id: "2EE8126A66A0B82B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "create:foods"
+					criterion: ""
+					id: "62DBEE9C4F5A27D9"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 5.25d
+		}
+	]
+}

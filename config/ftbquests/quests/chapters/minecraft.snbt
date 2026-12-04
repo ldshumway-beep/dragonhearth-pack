@@ -1,0 +1,737 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minecraft"
+	group: "620042A0F9159BC8"
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "115566E1F81019DF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "770BD133CED62CD3"
+			rewards: [
+				{
+					count: 8
+					id: "2D931581C5779A61"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "73C7238ADF589D39"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "44AE6D1E4A6D7236"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"770BD133CED62CD3"
+			]
+			id: "15CC928C0C6AE57D"
+			rewards: [
+				{
+					count: 4
+					id: "20C31B4BF49FA909"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					id: "243C99E85FDDD445"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "12CD21136E81EE05"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15CC928C0C6AE57D"
+			]
+			id: "47EB4A5D5458F244"
+			rewards: [
+				{
+					count: 16
+					id: "1CF2507FC353F607"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/mine_stone"
+					criterion: ""
+					id: "18EF240FE63528CD"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15CC928C0C6AE57D"
+			]
+			id: "20CC8BEDB1DD12C7"
+			rewards: [
+				{
+					count: 2
+					id: "1FD183C3FDAC8322"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "209CA9E92D6C7EEE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2CA283835E06A7E5"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"15CC928C0C6AE57D"
+			]
+			id: "6B9DC9547631ABFE"
+			rewards: [
+				{
+					count: 4
+					id: "68EF68F74762098B"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "67BA0199765E4B4C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+					id: "51AA777AFA826A0B"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"47EB4A5D5458F244"
+			]
+			id: "56F25571D3F655B1"
+			rewards: [
+				{
+					count: 6
+					id: "13EE7AAD7B5A3ED4"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "60EE22307B0B0EB6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/smelt_iron"
+					criterion: ""
+					id: "17AF97CD45CC7F1B"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"56F25571D3F655B1"
+			]
+			id: "66AFCB1D8BEF81AD"
+			rewards: [
+				{
+					id: "5BD2BC52EA8454BA"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+					type: "item"
+				}
+				{
+					id: "55D7044D5310FC86"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/obtain_armor"
+					criterion: ""
+					id: "2074818B52D28EC3"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"56F25571D3F655B1"
+			]
+			id: "33225E80658033E1"
+			rewards: [
+				{
+					count: 8
+					id: "5B6372B2CCB46C81"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "1AE06F94D855A62E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1165ACCA5905082C"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"56F25571D3F655B1"
+			]
+			id: "20C492E0EB3E454D"
+			rewards: [
+				{
+					id: "16B13D93096816DD"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7B095A2F74AEA187"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/mine_diamond"
+					criterion: ""
+					id: "239DEF9B19A107B7"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"20C492E0EB3E454D"
+			]
+			id: "15732936235A2975"
+			rewards: [
+				{
+					count: 16
+					id: "4B218AA4BD69A45E"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4BD1D51D021FA713"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					id: "18EB2E4FA04F824E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+					id: "114C6931DF66971F"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"20C492E0EB3E454D"
+			]
+			id: "23AECD0B85C46B03"
+			rewards: [
+				{
+					count: 8
+					id: "5565E5134A27A15B"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "1914EB8795B35E5B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/enter_the_nether"
+					criterion: ""
+					id: "7C39BEC53B1A1BE5"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"23AECD0B85C46B03"
+			]
+			id: "1A4B512A72A7D7C9"
+			rewards: [
+				{
+					id: "4B6576FE72DE1418"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/find_fortress"
+					criterion: ""
+					id: "78C48F6CE398494D"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"1A4B512A72A7D7C9"
+			]
+			id: "33A80B1F8A600B92"
+			rewards: [
+				{
+					count: 4
+					id: "25F223682615BDC7"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "5883100BFBF2B56B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/obtain_blaze_rod"
+					criterion: ""
+					id: "64D4A2C0AA1B1869"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"33A80B1F8A600B92"
+			]
+			id: "24910D36CB5BFB40"
+			rewards: [
+				{
+					count: 16
+					id: "1FF81D71E8A104BA"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+				{
+					id: "43627AF23161F068"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+					id: "5252B10BE46D0F02"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"23AECD0B85C46B03"
+			]
+			id: "7854908BF60F24A1"
+			rewards: [
+				{
+					count: 8
+					id: "468179E8ADCB2770"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "64953D54ED906B22"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/find_bastion"
+					criterion: ""
+					id: "18643670A94B8167"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"23AECD0B85C46B03"
+			]
+			id: "1E37B1DCE0C0D704"
+			rewards: [
+				{
+					id: "713F97A163A34DA5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/obtain_ancient_debris"
+					criterion: ""
+					id: "27371D021D0558F2"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1E37B1DCE0C0D704"
+			]
+			id: "6F5B49AE3B67E2C9"
+			rewards: [
+				{
+					id: "1FC502F9530A47CE"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "34D806CADD806675"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecraft:nether/netherite_armor"
+					criterion: ""
+					id: "2E8EBDCE36F5BF4C"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"33A80B1F8A600B92"
+			]
+			id: "13C9D34DD6588C6A"
+			rewards: [
+				{
+					count: 4
+					id: "27B1C207FA38384B"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "625ABE6A25E44624"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/follow_ender_eye"
+					criterion: ""
+					id: "4BE15BE379F7583E"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"13C9D34DD6588C6A"
+			]
+			id: "2F0A1E120C4F7E86"
+			rewards: [
+				{
+					count: 2
+					id: "6D7C66D330A38D65"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/enter_the_end"
+					criterion: ""
+					id: "58F377D791AE8D62"
+					type: "advancement"
+				}
+			]
+			x: 20.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"2F0A1E120C4F7E86"
+			]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "35B8E634783C72C4"
+			rewards: [
+				{
+					count: 4
+					id: "238EDCF77F6E6F9A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5DC10612B2327BB3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					id: "134AEEAB842F3864"
+					type: "advancement"
+				}
+			]
+			x: 22.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"35B8E634783C72C4"
+			]
+			id: "7DC2CBEEC3BCD14F"
+			rewards: [
+				{
+					count: 32
+					id: "79BE6826A4DED6BB"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "62DD599152E8C747"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:end/elytra"
+					criterion: ""
+					id: "3AC0103544D1E969"
+					type: "advancement"
+				}
+			]
+			x: 24.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"24910D36CB5BFB40"
+			]
+			id: "6FFE13360901FE24"
+			rewards: [
+				{
+					count: 16
+					id: "5F69CA9DCEBD316A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "7F0629121C4B4603"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/summon_wither"
+					criterion: ""
+					id: "6ADF04065F2845A0"
+					type: "advancement"
+				}
+			]
+			x: 20.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"6FFE13360901FE24"
+			]
+			id: "25FB6C46A5B9AA18"
+			rewards: [
+				{
+					count: 4
+					id: "3287608D80991238"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "40BC27F242AEE28E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/create_beacon"
+					criterion: ""
+					id: "70FBA679C330B7F4"
+					type: "advancement"
+				}
+			]
+			x: 22.5d
+			y: 8.75d
+		}
+	]
+}

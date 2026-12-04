@@ -1,0 +1,782 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses"
+	group: "45EBC657E4161FBD"
+	icon: {
+		id: "minecraft:wither_skeleton_skull"
+	}
+	id: "2A25D1A2C851F11B"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "24BC208EC0793870"
+			rewards: [
+				{
+					count: 2
+					id: "2177E2B6F73E9E02"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "220B484BE47A7B76"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"24BC208EC0793870"
+			]
+			id: "6A15FE020BE72502"
+			rewards: [
+				{
+					count: 2
+					id: "6C44CA309EE7BE7E"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "119D59F7E8A7CE62"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+					criterion: ""
+					id: "634CE3A882C88FC0"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A15FE020BE72502"
+			]
+			id: "26F58A091B278A8A"
+			rewards: [
+				{
+					id: "1AB1C5CE3AE969D5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_frostmaw"
+					criterion: ""
+					id: "620A62BAC3B2651D"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26F58A091B278A8A"
+			]
+			id: "1C8B47411C5768DE"
+			rewards: [
+				{
+					id: "765E2B393DB28798"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_umvuthi"
+					criterion: ""
+					id: "1002F59D7997F599"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26F58A091B278A8A"
+			]
+			id: "6532F17C88B857EB"
+			rewards: [
+				{
+					id: "215F87672702DE35"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "mowziesmobs:sculptor_challenge"
+					criterion: ""
+					id: "6506D581B86402D7"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"24BC208EC0793870"
+			]
+			id: "5FFBF7832DC3C202"
+			rewards: [
+				{
+					id: "505D86F540DB9E19"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_cave_spider_boss"
+					criterion: ""
+					id: "35CEBFCA46BB4A41"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"5FFBF7832DC3C202"
+			]
+			id: "3966AA28DCED92DD"
+			rewards: [
+				{
+					id: "7B925C28B0304D07"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_breeze_boss"
+					criterion: ""
+					id: "2FFFB95CA2A78497"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"5FFBF7832DC3C202"
+			]
+			id: "68F6F38B9DDCEDC7"
+			rewards: [
+				{
+					id: "5AD7C921BA0CB359"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_guardian_boss"
+					criterion: ""
+					id: "7226BEE11D44AE3D"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3966AA28DCED92DD"
+				"68F6F38B9DDCEDC7"
+			]
+			id: "5A7031C6E541831F"
+			rewards: [
+				{
+					count: 3
+					id: "6D1D5A4295DCB3B1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "58E99232CA57D5E3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_all_minibosses"
+					criterion: ""
+					id: "219A2A44676B0CCF"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"24BC208EC0793870"
+			]
+			id: "548F3F706F44F865"
+			rewards: [
+				{
+					id: "7853BC7056D1365B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:pumpkin_lord"
+					criterion: ""
+					id: "24C4E4311F60EF81"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"548F3F706F44F865"
+			]
+			id: "7C643A36B4FAE0D1"
+			rewards: [
+				{
+					id: "730203A3CD6DAA06"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:wrong_santa"
+					criterion: ""
+					id: "5AE7FA910C9C7577"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"548F3F706F44F865"
+			]
+			id: "45BE8026BBB0C39D"
+			rewards: [
+				{
+					id: "7FADA291F3683A42"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:horror_underthe_mantle"
+					criterion: ""
+					id: "2C07B704CB81ADF3"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"24BC208EC0793870"
+			]
+			id: "3BFF6951FC67F304"
+			rewards: [
+				{
+					id: "5C6A47FA199CCBC3"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_yeti"
+					criterion: ""
+					id: "1B9E27A8FA4D19A1"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"3BFF6951FC67F304"
+			]
+			id: "75CF0B215D2208CB"
+			rewards: [
+				{
+					id: "5E3403918A581CFC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_sandworm"
+					criterion: ""
+					id: "44F2D414156C66F8"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"3BFF6951FC67F304"
+			]
+			id: "76061A58F4E2FB2B"
+			rewards: [
+				{
+					id: "24C517B4B5011FBC"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_kraken"
+					criterion: ""
+					id: "3E4F0998D95C2E9D"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"75CF0B215D2208CB"
+			]
+			id: "670917BD1A0089C6"
+			rewards: [
+				{
+					id: "72939781C326B429"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_underworld_knight"
+					criterion: ""
+					id: "63F984190F0AD7F0"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"670917BD1A0089C6"
+			]
+			id: "3460EA3CB574B4B7"
+			rewards: [
+				{
+					id: "108E9EA8C02DE0BD"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "2E8F34164AD9665D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_dragon"
+					criterion: ""
+					id: "7FA367B1DBDF3800"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"24BC208EC0793870"
+			]
+			id: "1F402611DDB4DD11"
+			rewards: [
+				{
+					id: "1D85A1AEF5F90929"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+					criterion: ""
+					id: "6CEF2E2B5C2DDE5F"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1F402611DDB4DD11"
+			]
+			id: "2C6671C8CF94D341"
+			rewards: [
+				{
+					id: "3271AC96AD85B9D2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat"
+					criterion: ""
+					id: "1162C9BCE2D610F0"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"1F402611DDB4DD11"
+			]
+			id: "2083919131D601AA"
+			rewards: [
+				{
+					id: "754BE4836D84D8D9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+					criterion: ""
+					id: "4B07EE983DD1ABDE"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"2083919131D601AA"
+			]
+			id: "621AC4D81975A9D7"
+			rewards: [
+				{
+					id: "4F3C84B7E2DEA9FE"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "2C4A217778B7CA39"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+					criterion: ""
+					id: "1F4F2E046A7661A7"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"24BC208EC0793870"
+			]
+			id: "1C27BB40F2A108DE"
+			rewards: [
+				{
+					id: "1BDE51085BA184B7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ender_golem"
+					criterion: ""
+					id: "6846F405A27F46CC"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1C27BB40F2A108DE"
+			]
+			id: "687D67D58641A6F2"
+			rewards: [
+				{
+					id: "4A901AF434CE0132"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_monstrosity"
+					criterion: ""
+					id: "22619AF46F1FDB81"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 15.75d
+		}
+		{
+			dependencies: [
+				"1C27BB40F2A108DE"
+			]
+			id: "39D026CB4E1FA77B"
+			rewards: [
+				{
+					id: "6B7C99D6815268B6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ender_guardian"
+					criterion: ""
+					id: "16B30ED821BD22A0"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"687D67D58641A6F2"
+			]
+			id: "6A5F8D23764B2D2E"
+			rewards: [
+				{
+					id: "2C41693AA5A2A218"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					id: "5D540327F8CB7770"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 15.75d
+		}
+		{
+			dependencies: [
+				"39D026CB4E1FA77B"
+			]
+			id: "462CF54B4612C984"
+			rewards: [
+				{
+					id: "18427F00FBDF9F38"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_harbinger"
+					criterion: ""
+					id: "512CBEB56A6DEDE9"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"39D026CB4E1FA77B"
+			]
+			id: "3C925384763CF320"
+			rewards: [
+				{
+					id: "7137B497081AE93E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_leviathan"
+					criterion: ""
+					id: "2AB4DA67FD00A6DB"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"1C27BB40F2A108DE"
+			]
+			id: "7C38156801B5DF29"
+			rewards: [
+				{
+					id: "70727723A45AE1D1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_remnant"
+					criterion: ""
+					id: "57FB1381A2F1ABEB"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"7C38156801B5DF29"
+			]
+			id: "4BBA4CFC5D3111F4"
+			rewards: [
+				{
+					id: "465144DB7F066C90"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_maledictus"
+					criterion: ""
+					id: "5EB8692769C5EB23"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"3C925384763CF320"
+			]
+			id: "4D0FE2F774CA326C"
+			rewards: [
+				{
+					id: "2EAADB28E5B097E6"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:kill_scylla"
+					criterion: ""
+					id: "6B8A7368DF7BA5ED"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"6A5F8D23764B2D2E"
+				"462CF54B4612C984"
+				"4BBA4CFC5D3111F4"
+				"4D0FE2F774CA326C"
+			]
+			id: "1F355D94B5252FC3"
+			rewards: [
+				{
+					id: "791309E0DD588D1E"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1D24D83934CB6FB8"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_all_bosses"
+					criterion: ""
+					id: "185D51EA1BA38FF7"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 21.0d
+		}
+	]
+}

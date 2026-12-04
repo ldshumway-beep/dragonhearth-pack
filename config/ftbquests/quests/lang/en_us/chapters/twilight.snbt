@@ -1,0 +1,24 @@
+{
+	quest.1A2D1C655B399F66.title: "Clear Skies"
+	quest.27D1BC16D1A6958A.title: "The Boots Are Mine!"
+	quest.30D870D3BEDCBA7C.title: "A Step Too Far"
+	quest.31B4DC3578B0AC7C.title: "Mighty Stroganoff"
+	quest.3310516293F14263.title: "I Can See Forever"
+	quest.374371C62BB497E4.title: "Bring Out Your Dead"
+	quest.421387AFBF6CEAC8.title: "Hydra Slayer"
+	quest.4B9709C92AF45429.title: "Tears of Fire"
+	quest.5BE431D2ACC9C5B6.title: "Trophied Champion"
+	quest.60E7AE606456030C.title: "I Wish for More Burning"
+	quest.6645F0DA1FE57AA5.quest_desc: [
+		"Make a 2x2 pool of water ringed with flowers, then throw in a diamond to open the portal."
+		""
+		"The Twilight Forest is a chain of bosses. Each one unlocks the next area. Follow this chapter in order."
+	]
+	quest.6645F0DA1FE57AA5.quest_subtitle: "A forest of bosses"
+	quest.6645F0DA1FE57AA5.title: "Into the Twilight"
+	quest.66D11C2CF9DE13C9.title: "Time to Even the Scales"
+	quest.68F6AE7342F1873F.title: "Naga Armorer"
+	quest.720FD1906A64912B.title: "The Silence of the Forest"
+	quest.738A7F4A5C90076E.title: "Carminite Acclimation"
+	quest.7EF490AC9362C714.title: "Alpha Fur"
+}

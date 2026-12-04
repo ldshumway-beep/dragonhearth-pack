@@ -1,0 +1,660 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "colony"
+	group: "3CAE106B8DA521D5"
+	icon: {
+		id: "minecolonies:blockhuttownhall"
+	}
+	id: "75D2C6E72FA62B39"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "48DEF435F2A4492B"
+			rewards: [
+				{
+					id: "2D8C5670E6111A29"
+					item: {
+						count: 1
+						id: "minecolonies:supplycampdeployer"
+					}
+					type: "item"
+				}
+				{
+					id: "62435288BD8C0772"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/root"
+					criterion: ""
+					id: "4BC3599597A8ABBE"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"48DEF435F2A4492B"
+			]
+			id: "11DB2CB0C0805C3E"
+			rewards: [
+				{
+					id: "242D80E62C8F6A2A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/place_townhall"
+					criterion: ""
+					id: "7C02FD9AAE2DC649"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"11DB2CB0C0805C3E"
+			]
+			id: "5719CE7817765CDE"
+			rewards: [
+				{
+					count: 32
+					id: "6148642551024007"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "45853CADAA346047"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/start_builder"
+					criterion: ""
+					id: "596754A23BB96EAD"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5719CE7817765CDE"
+			]
+			id: "4B6237FD84513259"
+			rewards: [
+				{
+					id: "659F4955E6300962"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/fulfill_request"
+					criterion: ""
+					id: "298EB37CEB86CD44"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5719CE7817765CDE"
+			]
+			id: "402892C6E3097D0B"
+			rewards: [
+				{
+					count: 64
+					id: "70618BE7FCDDB528"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+				{
+					id: "1A7A36DE9097ED36"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_builder"
+					criterion: ""
+					id: "77A03EE785493461"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"402892C6E3097D0B"
+			]
+			id: "51FF831FBEA9FBF0"
+			rewards: [
+				{
+					id: "5C2FD970D7F07E65"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_tavern"
+					criterion: ""
+					id: "1DC90767948084FE"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"402892C6E3097D0B"
+			]
+			id: "222A2FD74D9E191F"
+			rewards: [
+				{
+					count: 16
+					id: "2D79DD260114951A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/citizen_eat_food_first"
+					criterion: ""
+					id: "60BD5ADC63E5D59E"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"222A2FD74D9E191F"
+			]
+			id: "6389CC19C69CE41D"
+			rewards: [
+				{
+					count: 16
+					id: "57BF1998B88C432D"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "7913E885E61F7C9D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_farmer"
+					criterion: ""
+					id: "72F6C9FFB30C75F1"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"402892C6E3097D0B"
+			]
+			id: "668CA807C2EA1001"
+			rewards: [
+				{
+					id: "117773827571576F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_lumberjack"
+					criterion: ""
+					id: "21B9A29C602148E3"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"402892C6E3097D0B"
+			]
+			id: "1B06A00653D7691C"
+			rewards: [
+				{
+					id: "70A0EBE76B62CD2B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_miner"
+					criterion: ""
+					id: "26E7A910C236A7F4"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6389CC19C69CE41D"
+			]
+			id: "1EEB9ED241A6DAEB"
+			rewards: [
+				{
+					id: "520E61D2B8983EAF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_cook"
+					criterion: ""
+					id: "65C12818FB410219"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"402892C6E3097D0B"
+			]
+			id: "43C659924C09901B"
+			rewards: [
+				{
+					count: 2
+					id: "7C1F04D41D92476E"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					type: "item"
+				}
+				{
+					id: "255D84AD4F1339DC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_guard_tower"
+					criterion: ""
+					id: "493310A8F37ED8B2"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"668CA807C2EA1001"
+			]
+			id: "30BBE776F00AC369"
+			rewards: [
+				{
+					id: "42FCE85CF3D342D6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_delivery_person"
+					criterion: ""
+					id: "41A33EFE9DE1D08B"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"30BBE776F00AC369"
+			]
+			id: "61CFA8AF0AFCD432"
+			rewards: [
+				{
+					count: 8
+					id: "682F8EFD221DFC1E"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+				{
+					id: "172F57EB3EB9EF9A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_warehouse"
+					criterion: ""
+					id: "329378246ECD1DAD"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"402892C6E3097D0B"
+			]
+			id: "184915823DF4B71B"
+			rewards: [
+				{
+					id: "2A889415B42E31E0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_builder_2"
+					criterion: ""
+					id: "6FD2B7921DC884E7"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"51FF831FBEA9FBF0"
+			]
+			id: "64906A5F9661261D"
+			rewards: [
+				{
+					count: 8
+					id: "4F632768083D9D89"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "19CF789B42465218"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_5"
+					criterion: ""
+					id: "35DCF1BE986E4E3D"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"64906A5F9661261D"
+			]
+			id: "1090494BCB808F8F"
+			rewards: [
+				{
+					count: 2
+					id: "4B1F5E6D4673C9FD"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "25565DBF9DE034D5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_10"
+					criterion: ""
+					id: "412F5AF294B0E181"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1090494BCB808F8F"
+			]
+			id: "4B8C656C0B642B23"
+			rewards: [
+				{
+					count: 16
+					id: "4EFB8F6F469876A6"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					id: "62063C4326A2DCA8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_library"
+					criterion: ""
+					id: "7ADBF797EF2B764B"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1B06A00653D7691C"
+			]
+			id: "3AA623E17E993680"
+			rewards: [
+				{
+					id: "47E4297E969253DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_smeltery"
+					criterion: ""
+					id: "7296BE922D277DC7"
+					type: "advancement"
+				}
+			]
+			x: 11.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"43C659924C09901B"
+				"1090494BCB808F8F"
+			]
+			id: "753B3A5E5D52FC9C"
+			rewards: [
+				{
+					id: "74783EE0FD138DAE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+					id: "4F709A4EE17D552D"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1090494BCB808F8F"
+			]
+			id: "5B88F6586714B69A"
+			rewards: [
+				{
+					count: 4
+					id: "18825B100B9BB7EC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7F5E9EED33FF4440"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_25"
+					criterion: ""
+					id: "1D0BE7E97E1B4920"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"5B88F6586714B69A"
+			]
+			id: "45CDBBA05BEB0894"
+			rewards: [
+				{
+					count: 2
+					id: "727EC3D5D0CE83F2"
+					item: {
+						count: 1
+						id: "minecraft:emerald_block"
+					}
+					type: "item"
+				}
+				{
+					id: "30F98F505E9621EC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall_5"
+					criterion: ""
+					id: "4690ACD83C2EEFE4"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"5B88F6586714B69A"
+			]
+			id: "18DBA872BA47276A"
+			rewards: [
+				{
+					count: 2
+					id: "3EE12975713CAF3A"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "4A621CC810CFE62D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_50"
+					criterion: ""
+					id: "786F48C4284CC2DE"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 12.25d
+		}
+	]
+}

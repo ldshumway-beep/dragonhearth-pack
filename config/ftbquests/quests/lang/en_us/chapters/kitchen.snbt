@@ -1,0 +1,41 @@
+{
+	quest.1130368ECC3F9474.title: "Watch Your Fingers"
+	quest.141DFC5C224D659A.title: "Nourishing!"
+	quest.15BBADB577420D15.title: "Tall-mato"
+	quest.15C1A304A8508D0A.title: "Dinner's Served!"
+	quest.27CCD74FC5272EF5.title: "Grasping at Straws"
+	quest.2AB85E3979867272.title: "Advanced Composting"
+	quest.2B5D8ABA3E6CDBF9.title: "Something Hearty"
+	quest.2F3A5B347603F89F.quest_desc: [
+		"Cooking here is hands-on: you chop, stir and plate food yourself."
+		""
+		"Good meals give long-lasting buffs like Comfort and Nourishment. Bring some on every adventure."
+	]
+	quest.2F3A5B347603F89F.quest_subtitle: "Farmer's Delight, Hands-On Delight and Brewin' and Chewin'"
+	quest.2F3A5B347603F89F.title: "A World of Flavor"
+	quest.31732B72A7B4ABD5.title: "Hunt and Gather"
+	quest.356FDAA6224EB921.quest_desc: [
+		"The Keg ferments drinks and ages cheese. It works slowly, so set it up and come back later."
+	]
+	quest.356FDAA6224EB921.title: "Bring Out the Keg"
+	quest.3ADCB6ED63520E63.quest_desc: [
+		"Eat one of every meal. A long one, best done together over many sessions."
+	]
+	quest.3ADCB6ED63520E63.title: "Master Chef"
+	quest.3BF37D5DF873B3EA.title: "Pizza Night"
+	quest.3CBCB1B2C5DE9FC2.title: "Sizzling Hot!"
+	quest.4234AA26DD82B635.quest_desc: [
+		"Wild cabbages, tomatoes, onions and rice grow around the world. Break them for seeds."
+	]
+	quest.4234AA26DD82B635.title: "Crops of the Wild"
+	quest.4D96A41B86E520E3.title: "Crop Rotation"
+	quest.5A499236505F5C16.quest_desc: [
+		"Feasts like Roast Chicken or Shepherd's Pie are placed down and shared. Great for game night."
+	]
+	quest.5A499236505F5C16.title: "A Glorious Feast"
+	quest.61D5C9B31FC36320.title: "Plant Food"
+	quest.673342357783DF79.title: "Say Cheese"
+	quest.679861EC5267C2D1.title: "Proper Kitchen"
+	quest.69977083BB823BC1.title: "Dipping Your Roots"
+	quest.79EBC7F3CCFDCBB7.title: "Sweet Mead"
+}

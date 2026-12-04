@@ -1,0 +1,405 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "caves"
+	group: "45EBC657E4161FBD"
+	icon: {
+		id: "alexscaves:cave_map"
+	}
+	id: "4D95229FE2CA724C"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "60022D113E70D53B"
+			rewards: [
+				{
+					id: "47459502E3B4FE79"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/root"
+					criterion: ""
+					id: "5BD4149090DB16BB"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"60022D113E70D53B"
+			]
+			id: "55A678D1CB28E51D"
+			rewards: [
+				{
+					id: "2A7FC69957C73631"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/cave_map"
+					criterion: ""
+					id: "647A66C206E1AF9C"
+					type: "advancement"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"55A678D1CB28E51D"
+			]
+			id: "571F51F62D1E8556"
+			rewards: [
+				{
+					id: "785CDEEB6C697EAF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_magnetic_caves"
+					criterion: ""
+					id: "3E0327181DA30CF3"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"55A678D1CB28E51D"
+			]
+			id: "68DA290CDB131F59"
+			rewards: [
+				{
+					id: "235E833A4C9F3089"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_primordial_caves"
+					criterion: ""
+					id: "74309F03F85C855C"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"55A678D1CB28E51D"
+			]
+			id: "2E5269729EB26B72"
+			rewards: [
+				{
+					id: "257D6F056FFF6D3C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_toxic_caves"
+					criterion: ""
+					id: "6E0DC734C23BAB95"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"55A678D1CB28E51D"
+			]
+			id: "3CF99FBD5FE68075"
+			rewards: [
+				{
+					id: "649E08216E34D849"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
+					criterion: ""
+					id: "3574D6004C719D48"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"55A678D1CB28E51D"
+			]
+			id: "1595D35AA3D317DF"
+			rewards: [
+				{
+					id: "23E3846E54BBE24D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_forlorn_hollows"
+					criterion: ""
+					id: "67F992CA89092ECD"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"55A678D1CB28E51D"
+			]
+			id: "793923E1EF799AAD"
+			rewards: [
+				{
+					id: "30DA7F17FD2D8E08"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_candy_cavity"
+					criterion: ""
+					id: "6B17AEC053AE0309"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"571F51F62D1E8556"
+			]
+			id: "3230635B2A7C424F"
+			rewards: [
+				{
+					id: "6963733061E3C06B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/defeat_magnetron"
+					criterion: ""
+					id: "71C3F49D355A727E"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"68DA290CDB131F59"
+			]
+			id: "451095AE4AC0465D"
+			rewards: [
+				{
+					id: "3867651FD076B476"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_dinosaur"
+					criterion: ""
+					id: "7321619F372F4659"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"451095AE4AC0465D"
+			]
+			id: "222A6FAC38B4DFB3"
+			rewards: [
+				{
+					id: "73A830231757E6C2"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/tame_vallumraptor"
+					criterion: ""
+					id: "417272E799462CA2"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"451095AE4AC0465D"
+			]
+			id: "41AA4B2B272CBAC3"
+			rewards: [
+				{
+					count: 3
+					id: "703F39A163DA26A2"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7749851E68B82670"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/defeat_luxtructosaurus"
+					criterion: ""
+					id: "258D4EBC56490458"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3CF99FBD5FE68075"
+			]
+			id: "2ADCE1C7E59A50BB"
+			rewards: [
+				{
+					id: "39DEA44BDC2A963C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/ride_submarine"
+					criterion: ""
+					id: "7B3A944891C2D9CE"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"1595D35AA3D317DF"
+			]
+			id: "512C18AB1A42D63E"
+			rewards: [
+				{
+					count: 3
+					id: "51E3A28EAE44057A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "59A6292018832548"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/defeat_forsaken"
+					criterion: ""
+					id: "3436C26ABA568E4A"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"2E5269729EB26B72"
+			]
+			id: "33151F7655CEB502"
+			rewards: [
+				{
+					id: "40EE26D803E51491"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/tame_tremorzilla"
+					criterion: ""
+					id: "30F9962F1D43F865"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"793923E1EF799AAD"
+			]
+			id: "3A67322131B78303"
+			rewards: [
+				{
+					id: "100E2AFE683554AA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/tame_candicorn"
+					criterion: ""
+					id: "351D54FB664076A8"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 10.5d
+		}
+	]
+}
