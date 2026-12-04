@@ -5,6 +5,10 @@ file = "config/combat_roll/client.json5"
 hash = "5f5c3c0cfdcf590cc0f0b491e0de90e3bb028f0ca4cb7dbe56c5661a9145dd5c"
 
 [[files]]
+file = "config/combat_roll/hud_config.json"
+hash = "0524356102856e2e5cd7f543f47d42082f8b66ede8e0226c246b30437d7abdb3"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "092140b769cceafc571ad3f68396326ae6bee88c162f9fcfd660654e09c93919"
 
