@@ -215,6 +215,16 @@ hash = "61c217d92d9898eaee348ac3e8887e5e1709737acd5f7cfdd7e6272b0096b5ad"
 metafile = true
 
 [[files]]
+file = "mods/exposure-neoforge-1-21-1-1-9-18.pw.toml"
+hash = "5a37a0d4162e6f039b8d2558e836d453b388a3568973ff79b89a94e9e51d3ece"
+metafile = true
+
+[[files]]
+file = "mods/exposure-polaroid-neoforge-1-21-1-1-1-6.pw.toml"
+hash = "0006867a6e227d7e6e226379c15a92ca5072bd38080c24773fae48799389bf3f"
+metafile = true
+
+[[files]]
 file = "mods/fallingtree-1-21-1-1-21-1-11.pw.toml"
 hash = "c1153ee3c1a14314d7cbdf7b7471e60b1f682014c97e7e074239c0541a21c840"
 metafile = true
