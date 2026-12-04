@@ -57,60 +57,8 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "3b6e953cdca7978d8aa6f83545fe2b4dca3186d80712e9822fb4fac299602f99"
 
 [[files]]
-file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "92ebfd5b50d441a5a48d812ea70ceb8f41eac2e785557d341443cd9e86b8044a"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
-hash = "af670b877773e4d5dd4ed1a90eb281ceaaa9450f85b905efbccac890671cfa1c"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/aether.snbt"
-hash = "1e82899012559b22a613134188891efa9a3b83fd81c047ed4487c776bd79a796"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/bosses.snbt"
-hash = "13d7baa79bf3ec00a0bfcb0b679d5d5da6d165766089eb6583b4cf27ac53c806"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/caves.snbt"
-hash = "8b8c0122efaa04cd53ea05bf88427e753dd963349ca773ee42f704ebb02e1aed"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/colony.snbt"
-hash = "f971962570572acecfe344ab581787d2d028dcf50eaaec9e65ce0f8741dbddea"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/create.snbt"
-hash = "419cb59c27a85c3dba55628fc9bc4787458dccfa7239bb6bf5bd33955909db24"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/dragons.snbt"
-hash = "2a72a83a563056f5ac89098b512bd76cc1d44abcc154009547daebdd6d326f49"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/explore.snbt"
-hash = "f3544089305001398af0577209815a24481949d60b1b1e0fd7f10bad0eec11d3"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/kitchen.snbt"
-hash = "a130623cf87db5366b973f633a1a3561f95a29a968bde0e71fb510dc04b13cb2"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/magic.snbt"
-hash = "555dd67384495880470f8fc8048b35f58f3c6769cf45909e55a724cca6db0293"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/minecraft.snbt"
-hash = "6be2de1570e9f6931f8d538eb5aa690024ad349c17c85977fae6a80609803c10"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/twilight.snbt"
-hash = "c0263eadce1cb76a0a59532520959ba21f1f3bb84c36a6402396fc9bead09e59"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/file.snbt"
-hash = "a2d17519974456741d0997641ed1cc0319707e0940355d7b6afc7da6d66eb834"
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "c18d957ce0579f6c17d72bbfdf9aaabe25d40789a1fa88b8260387c40a552872"
 
 [[files]]
 file = "config/paxi/datapacks/cascades-source-v1-0-4-1-1-21-x.pw.toml"
