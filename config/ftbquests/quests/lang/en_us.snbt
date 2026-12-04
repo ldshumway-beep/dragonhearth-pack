@@ -14,45 +14,141 @@
 	chapter_group.45EBC657E4161FBD.title: "Adventure"
 	chapter_group.620042A0F9159BC8.title: "Start Here"
 	file.0000000000000001.title: "Dragonhearth"
+	quest.1047347C6FAAF21C.quest_desc: [
+		"The End Castle is a large structure on the outer End islands."
+	]
 	quest.1047347C6FAAF21C.title: "Spied Eye"
+	quest.1090494BCB808F8F.quest_desc: [
+		"Reach 10 colonists. Build houses and keep everyone fed and happy."
+	]
 	quest.1090494BCB808F8F.title: "Settlement"
+	quest.1130368ECC3F9474.quest_desc: [
+		"Place a Cutting Board, put an item on it, and hit it with a knife or axe to chop it."
+	]
 	quest.1130368ECC3F9474.title: "Watch Your Fingers"
+	quest.1130B45C3B2D4856.quest_desc: [
+		"The Burning Arena is a huge Nether arena where Ignis can be summoned."
+	]
 	quest.1130B45C3B2D4856.title: "A Massive Arena"
+	quest.11DB2CB0C0805C3E.quest_desc: [
+		"Use the Build Tool to place the Town Hall. This claims the land around it for your colony."
+	]
 	quest.11DB2CB0C0805C3E.title: "Start Your Colony"
+	quest.11E8C0A11EB2F8CE.quest_desc: [
+		"The lone citadel stands in frozen lands. Approach it to count."
+	]
 	quest.11E8C0A11EB2F8CE.title: "Frozen Remnants"
+	quest.13C9D34DD6588C6A.quest_desc: [
+		"Craft Eyes of Ender (ender pearl + blaze powder) and throw them. They fly toward the nearest stronghold."
+	]
 	quest.13C9D34DD6588C6A.title: "Eye Spy"
+	quest.140A266D2743F949.quest_desc: [
+		"The Apprentice's Spell Book holds more spells than the starter book."
+	]
 	quest.140A266D2743F949.title: "Getting the Hang of It"
+	quest.141DFC5C224D659A.quest_desc: [
+		"Big meals give Nourishment, which stops your hunger draining for a while. Great before a long trip."
+	]
 	quest.141DFC5C224D659A.title: "Nourishing!"
+	quest.1517414BA7A6FBA5.quest_desc: [
+		"A Mechanical Arm picks items up and puts them down. Hold it and click inputs and outputs before placing it."
+	]
 	quest.1517414BA7A6FBA5.title: "Busy Hands"
+	quest.15732936235A2975.quest_desc: [
+		"Craft an Enchanting Table (book, diamonds, obsidian) and surround it with bookshelves for better enchantments."
+	]
 	quest.15732936235A2975.title: "Enchanter"
+	quest.1595D35AA3D317DF.quest_desc: [
+		"The Forlorn Hollows are dark and full of shadow monsters. Bring lots of light."
+	]
 	quest.1595D35AA3D317DF.title: "Forlornliest Day of My Life"
+	quest.15BBADB577420D15.quest_desc: [
+		"Tomatoes climb rope. Hang rope above the crop and it grows taller and gives more fruit."
+	]
 	quest.15BBADB577420D15.title: "Tall-mato"
+	quest.15C1A304A8508D0A.quest_desc: [
+		"Place the Cooking Pot on a heat source like a campfire or stove. Add ingredients and a bowl, and wait."
+	]
 	quest.15C1A304A8508D0A.title: "Dinner's Served!"
 	quest.15CC928C0C6AE57D.quest_desc: [
 		"Falling Tree is installed: break the bottom log with an axe and the whole tree comes down."
 	]
 	quest.15CC928C0C6AE57D.title: "Punch a Tree"
+	quest.167388B153F4CD5D.quest_desc: [
+		"The Ruined Citadel is a stronghold out in the End. The Ender Guardian is inside."
+	]
 	quest.167388B153F4CD5D.title: "Another Stronghold?!"
+	quest.16B2A57B7AC5DEB0.quest_desc: [
+		"The Wayward Compass points toward the Catacombs, a dangerous dungeon."
+	]
 	quest.16B2A57B7AC5DEB0.title: "And So a Quest Begins"
+	quest.184915823DF4B71B.quest_desc: [
+		"Upgrade the Builder's Hut to level 2. Huts can only be upgraded up to the builder's level."
+	]
 	quest.184915823DF4B71B.title: "Level Up!"
+	quest.18C13B82EFBCBF87.quest_desc: [
+		"Attach sails or wool to a Windmill Bearing and right-click it. More sails means more power."
+	]
 	quest.18C13B82EFBCBF87.title: "A Mild Breeze"
+	quest.18DBA872BA47276A.quest_desc: [
+		"Reach 50 colonists. That's a real town."
+	]
 	quest.18DBA872BA47276A.title: "Village"
+	quest.1A2D1C655B399F66.quest_desc: [
+		"The Snow Queen rules the Aurora Palace on the Glacier."
+	]
 	quest.1A2D1C655B399F66.title: "Clear Skies"
+	quest.1A4B512A72A7D7C9.quest_desc: [
+		"Nether fortresses are dark brick bridges and halls. Blazes and wither skeletons live there."
+	]
 	quest.1A4B512A72A7D7C9.title: "A Terrible Fortress"
+	quest.1AAF4742E16DD8FD.quest_desc: [
+		"Piglin hamlets are small settlements. Wear gold to stay on their good side."
+	]
 	quest.1AAF4742E16DD8FD.title: "The Learned Piglins"
+	quest.1B06A00653D7691C.quest_desc: [
+		"The Mine digs shafts for ore and cobblestone. Upgrade it for deeper levels."
+	]
 	quest.1B06A00653D7691C.title: "Build the Mine"
+	quest.1BC51145C5DFE502.quest_desc: [
+		"Lone End Ships float out in the End void. Bring an elytra or plenty of blocks."
+	]
 	quest.1BC51145C5DFE502.title: "In Transit"
 	quest.1BEDA67A918D0085.quest_desc: [
 		"Goggles show how much stress your machines use. The wrench rotates and picks up Create blocks."
 	]
 	quest.1BEDA67A918D0085.title: "Kitted Out"
+	quest.1C27BB40F2A108DE.quest_desc: [
+		"Ender Golems guard End structures from L_Ender's Cataclysm. A good warm-up for the big bosses."
+	]
 	quest.1C27BB40F2A108DE.title: "Palette Swap"
+	quest.1C8B47411C5768DE.quest_desc: [
+		"Umvuthi rules the Umvuthana groves in savannas. Deal with its masked followers first."
+	]
 	quest.1C8B47411C5768DE.title: "Praise the Sun"
+	quest.1DF60CE4098A2BD2.quest_desc: [
+		"Collect every dragon plush. A good long-term goal to share."
+	]
 	quest.1DF60CE4098A2BD2.title: "Dragon Plush Hoarder"
+	quest.1E37B1DCE0C0D704.quest_desc: [
+		"Ancient Debris hides low in the Nether, around Y 15. Beds and TNT blow it out of the netherrack fast (beds explode in the Nether)."
+	]
 	quest.1E37B1DCE0C0D704.title: "Hidden in the Depths"
+	quest.1E4AC69DD11FA60D.quest_desc: [
+		"Fire your dragon's breath while riding it."
+	]
 	quest.1E4AC69DD11FA60D.title: "Not So Fireproof"
+	quest.1EDE2B942F7BC7F2.quest_desc: [
+		"Dragons are grouped into classes. See at least one dragon from every class."
+	]
 	quest.1EDE2B942F7BC7F2.title: "Strike, Fear, Mystery"
+	quest.1EEB9ED241A6DAEB.quest_desc: [
+		"A Restaurant feeds the whole colony, so you don't have to feed everyone by hand."
+	]
 	quest.1EEB9ED241A6DAEB.title: "Feeding the Masses"
+	quest.1F03C0D5FBFE9E7E.quest_desc: [
+		"The Bronze Dungeon is hidden inside an Aether hill. Defeat the Slider to open the next dungeons."
+	]
 	quest.1F03C0D5FBFE9E7E.title: "Like a Bossaru!"
 	quest.1F1AFFC1751E877A.quest_desc: [
 		"Spells come on scrolls. Put scrolls into a spell book at an Inscription Table, then cast with the spell keys."
@@ -61,26 +157,65 @@
 	]
 	quest.1F1AFFC1751E877A.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.1F1AFFC1751E877A.title: "There's More Than Meets the Eye"
+	quest.1F355D94B5252FC3.quest_desc: [
+		"Defeat every Cataclysm boss. The hardest goal in the pack."
+	]
 	quest.1F355D94B5252FC3.title: "The Cataclysmfarer"
+	quest.1F402611DDB4DD11.quest_desc: [
+		"The Night Lich lives in a tower in snowy biomes and fights at range. Close the distance fast."
+	]
 	quest.1F402611DDB4DD11.title: "Night Vanquisher"
+	quest.20106DDFC8059ED8.quest_desc: [
+		"Spend time with your dragon until you form a true bond."
+	]
 	quest.20106DDFC8059ED8.title: "True Bond"
+	quest.2039193BCBFEF3E4.quest_desc: [
+		"Visit every kind of illager and witch structure."
+	]
 	quest.2039193BCBFEF3E4.title: "The Ill Manored"
+	quest.2083919131D601AA.quest_desc: [
+		"The Nether Gauntlet is a giant fist in the Nether. Hit its eye when it opens."
+	]
 	quest.2083919131D601AA.title: "Through the Gauntlet"
+	quest.20C492E0EB3E454D.quest_desc: [
+		"Diamonds are most common deep down, around Y -58. Bring an iron pickaxe and plenty of torches."
+	]
 	quest.20C492E0EB3E454D.title: "Diamonds!"
 	quest.20CC8BEDB1DD12C7.quest_desc: [
 		"A backpack is the best early upgrade. Later, add a Pickup or Magnet upgrade so you stop running out of room."
 	]
 	quest.20CC8BEDB1DD12C7.title: "Pack Your Bags"
+	quest.20E9F9AAE7BDC9A3.quest_desc: [
+		"Staffs boost certain schools of magic and are cast from like a spell book."
+	]
 	quest.20E9F9AAE7BDC9A3.title: "No Longer Short-Staffed"
+	quest.222A2FD74D9E191F.quest_desc: [
+		"Put food in a colonist's inventory or a hut. Hungry colonists stop working."
+	]
 	quest.222A2FD74D9E191F.title: "Another Mouth to Feed"
+	quest.222A6FAC38B4DFB3.quest_desc: [
+		"Leave Dinosaur Nuggets in a chest for a vallumraptor to steal, then feed it to tame it."
+	]
 	quest.222A6FAC38B4DFB3.title: "Clever Girl"
+	quest.228981B821776125.quest_desc: [
+		"A Mechanical Press over a belt or depot flattens ingots into sheets."
+	]
 	quest.228981B821776125.title: "Bonk!"
+	quest.23188040ED180851.quest_desc: [
+		"Illager hideouts are small camps with loot. Clear the illagers and empty the chests."
+	]
 	quest.23188040ED180851.title: "Hide and Seek"
 	quest.23AECD0B85C46B03.quest_desc: [
 		"Bring fire resistance and a stack of blocks. The Nether is full of new structures in this pack."
 	]
 	quest.23AECD0B85C46B03.title: "We Need to Go Deeper"
+	quest.2411373D75A42946.quest_desc: [
+		"Use a Spout to coat food with honey or chocolate. Create sweets give strong food buffs."
+	]
 	quest.2411373D75A42946.title: "Balanced Diet"
+	quest.24910D36CB5BFB40.quest_desc: [
+		"Build a Brewing Stand with a blaze rod. Start with Awkward Potions: water bottle plus nether wart."
+	]
 	quest.24910D36CB5BFB40.title: "Local Brewery"
 	quest.24AEEAD2E16357C0.quest_desc: [
 		"Water wheels are the easiest first power source. Put one in flowing water."
@@ -93,8 +228,17 @@
 	]
 	quest.24BC208EC0793870.quest_subtitle: "Where the best loot lives"
 	quest.24BC208EC0793870.title: "Boss Hunting"
+	quest.25FB6C46A5B9AA18.quest_desc: [
+		"Craft a beacon with the Nether Star and set it on a pyramid of iron, gold, emerald, diamond or netherite blocks."
+	]
 	quest.25FB6C46A5B9AA18.title: "Bring Home the Beacon"
+	quest.25FE09D60A17DDC6.quest_desc: [
+		"Restore the Ancient Codex. One of the best spell books in the mod."
+	]
 	quest.25FE09D60A17DDC6.title: "Ancient Knowledge"
+	quest.2654529C28B65E6C.quest_desc: [
+		"A Deployer acts like a player's hand: it can place blocks, use items and attack."
+	]
 	quest.2654529C28B65E6C.title: "Artificial Intelligence"
 	quest.26A46434DE104177.quest_desc: [
 		"Dragonhearth's world is full of villages, taverns, dungeons and ruins. Each find here pays a little reward."
@@ -103,32 +247,77 @@
 	]
 	quest.26A46434DE104177.quest_subtitle: "The world is big. Go see it."
 	quest.26A46434DE104177.title: "Pack a Map"
+	quest.26F58A091B278A8A.quest_desc: [
+		"The Frostmaw sleeps in snowy biomes. Its icy breath freezes you in place, so keep moving and hit it from the side."
+	]
 	quest.26F58A091B278A8A.title: "Rude Awakening"
+	quest.27CCD74FC5272EF5.quest_desc: [
+		"Cut grass or wheat with a knife for straw. Straw makes Canvas, Organic Compost and Safety Nets."
+	]
 	quest.27CCD74FC5272EF5.title: "Grasping at Straws"
+	quest.27D1BC16D1A6958A.quest_desc: [
+		"Hollow Hills are mounds with caves full of ore and monsters. Small ones are a good start."
+	]
 	quest.27D1BC16D1A6958A.title: "The Boots Are Mine!"
+	quest.2809504B95E459EA.quest_desc: [
+		"Moa eggs can be found as loot in the Aether. Hatch them in an Incubator."
+	]
 	quest.2809504B95E459EA.title: "Don't Count Your Moas"
+	quest.294BD219DF2C9ACF.quest_desc: [
+		"Shrines are small trial structures with a challenge and a reward inside."
+	]
 	quest.294BD219DF2C9ACF.title: "A Major Trial of Strength"
+	quest.29C52CA61A109D50.quest_desc: [
+		"Once a wild dragon trusts you, it can be tamed. Patience and the right food matter more than force."
+	]
 	quest.29C52CA61A109D50.title: "Dragon Tamer"
 	quest.2A4588B26885F0CF.quest_desc: [
 		"Roosts are where dragons live. Roost maps from Hooligans point the way."
 	]
 	quest.2A4588B26885F0CF.title: "Trail Tracker"
+	quest.2AB85E3979867272.quest_desc: [
+		"Organic Compost slowly turns into Rich Soil. It speeds up near water, sunlight and mushrooms."
+	]
 	quest.2AB85E3979867272.title: "Advanced Composting"
+	quest.2ADCE1C7E59A50BB.quest_desc: [
+		"Craft and ride a Submarine. It's the safest way to explore the Abyssal Chasm."
+	]
 	quest.2ADCE1C7E59A50BB.title: "Captain Nemo"
+	quest.2B5D8ABA3E6CDBF9.quest_desc: [
+		"Cook Beef Stew in the Cooking Pot. Meals in bowls fill you up and give the Comfort buff."
+	]
 	quest.2B5D8ABA3E6CDBF9.title: "Something Hearty"
+	quest.2BB2E6E21FB4DD52.quest_desc: [
+		"Nether ports sit on lava seas. Bring fire resistance and a way across."
+	]
 	quest.2BB2E6E21FB4DD52.title: "Port o' Magma"
+	quest.2BF8FF7EA928DD79.quest_desc: [
+		"The Gold Dungeon is the last one. The Sun Spirit can only be hurt with its own ice crystals."
+	]
 	quest.2BF8FF7EA928DD79.title: "Extinguished"
+	quest.2C101FFF4D4B6240.quest_desc: [
+		"The Sunken City lies at the bottom of the ocean. Bring water breathing and light."
+	]
 	quest.2C101FFF4D4B6240.title: "Sunken in the Sea"
 	quest.2C35C2FE77CFBB24.quest_desc: [
 		"The Dead King waits at the bottom of the Catacombs. Bring friends."
 	]
 	quest.2C35C2FE77CFBB24.title: "Necronomicon"
+	quest.2C6671C8CF94D341.quest_desc: [
+		"The Void Blossom grows in lush caves. Watch the ground for spikes and burn down its petals."
+	]
 	quest.2C6671C8CF94D341.title: "Extreme Weeding"
 	quest.2E32978AE83FDDCF.quest_desc: [
 		"Fans blowing through fire smelt items, through lava blast them, through water wash them."
 	]
 	quest.2E32978AE83FDDCF.title: "Processing by Particle"
+	quest.2E5269729EB26B72.quest_desc: [
+		"The Toxic Caves are radioactive. Hazmat armor or radiation-curing food helps."
+	]
 	quest.2E5269729EB26B72.title: "Radiation Vibe"
+	quest.2F0A1E120C4F7E86.quest_desc: [
+		"Fill the End Portal frame with eyes and jump in. Bring blocks, a bow, and a water bucket."
+	]
 	quest.2F0A1E120C4F7E86.title: "The End?"
 	quest.2F3A5B347603F89F.quest_desc: [
 		"Cooking here is hands-on: you chop, stir and plate food yourself."
@@ -137,14 +326,41 @@
 	]
 	quest.2F3A5B347603F89F.quest_subtitle: "Farmer's Delight, Hands-On Delight and Brewin' and Chewin'"
 	quest.2F3A5B347603F89F.title: "A World of Flavor"
+	quest.30BBE776F00AC369.quest_desc: [
+		"Couriers carry requested items between the warehouse and huts. You'll want a couple as you grow."
+	]
 	quest.30BBE776F00AC369.title: "Special Delivery"
+	quest.30D870D3BEDCBA7C.quest_desc: [
+		"The Uncrafting Table breaks crafted items back into parts. Try uncrafting the table itself."
+	]
 	quest.30D870D3BEDCBA7C.title: "A Step Too Far"
+	quest.315D490C7CEF254F.quest_desc: [
+		"The Catacombs are full of undead mages. Bring food, healing and friends."
+	]
 	quest.315D490C7CEF254F.title: "Dungeon Delving"
+	quest.31732B72A7B4ABD5.quest_desc: [
+		"Knives cut crops and meat into ingredients and harvest extra drops like straw and ham."
+	]
 	quest.31732B72A7B4ABD5.title: "Hunt and Gather"
+	quest.31B4DC3578B0AC7C.quest_desc: [
+		"Find the Minoshroom at the bottom of the labyrinth in the swamp. It drops the Meef Stroganoff."
+	]
 	quest.31B4DC3578B0AC7C.title: "Mighty Stroganoff"
+	quest.3230635B2A7C424F.quest_desc: [
+		"The Magnetron is a mob made of floating metal blocks in the Magnetic Caves."
+	]
 	quest.3230635B2A7C424F.title: "Magnetron No More"
+	quest.32E04D5DF55E5BD8.quest_desc: [
+		"The Altar uses Ambrosium to enchant and repair Aether items."
+	]
 	quest.32E04D5DF55E5BD8.title: "Do You Believe in Magic?"
+	quest.3310516293F14263.quest_desc: [
+		"Craft a Magic Map to see the Twilight Forest's biomes and structures."
+	]
 	quest.3310516293F14263.title: "I Can See Forever"
+	quest.33151F7655CEB502.quest_desc: [
+		"Tame a Tremorzilla by feeding it lots of nuclear waste. A very long goal."
+	]
 	quest.33151F7655CEB502.title: "King of Monsters"
 	quest.33225E80658033E1.quest_desc: [
 		"Waystones are scattered around the world, often in villages. Right-click one to remember it."
@@ -152,22 +368,49 @@
 		"Teleporting between waystones costs XP, so keep a few levels saved."
 	]
 	quest.33225E80658033E1.title: "Waystones"
+	quest.33A80B1F8A600B92.quest_desc: [
+		"Blazes spawn around fortress spawners. Snowballs and a shield help a lot."
+	]
 	quest.33A80B1F8A600B92.title: "Into Fire"
+	quest.3460EA3CB574B4B7.quest_desc: [
+		"Ashlord, the Infernal Dragon, is Block Factory's toughest fight. Go as a group with your best gear."
+	]
 	quest.3460EA3CB574B4B7.title: "Dragon Slayer"
+	quest.3555DFDA5F4C8D1C.quest_desc: [
+		"Fill in every dragon's entry in the Book of Dragons."
+	]
 	quest.3555DFDA5F4C8D1C.title: "Dragon Master"
 	quest.356FDAA6224EB921.quest_desc: [
 		"The Keg ferments drinks and ages cheese. It works slowly, so set it up and come back later."
 	]
 	quest.356FDAA6224EB921.title: "Bring Out the Keg"
+	quest.35B8E634783C72C4.quest_desc: [
+		"Destroy the healing crystals on the pillars first, then fight the dragon. Bring friends and a bow."
+	]
 	quest.35B8E634783C72C4.title: "Free the End"
 	quest.364DA87F67D37232.quest_desc: [
 		"Trains need Sturdy Sheets for casings, tracks, a station, and a seat. Build two stations and a schedule for automatic travel."
 	]
 	quest.364DA87F67D37232.title: "All Aboard!"
+	quest.374371C62BB497E4.quest_desc: [
+		"The Lich sits atop the Lich Tower. Break through his shields and watch out for the minions he summons."
+	]
 	quest.374371C62BB497E4.title: "Bring Out Your Dead"
+	quest.3966AA28DCED92DD.quest_desc: [
+		"A breeze miniboss guards one of the Dungeons and Taverns structures. Its wind knocks you around, so stay away from ledges."
+	]
 	quest.3966AA28DCED92DD.title: "Freezing Breeze"
+	quest.396B73C8EA2B189D.quest_desc: [
+		"Dragons sometimes shed scales. Collect one from every species."
+	]
 	quest.396B73C8EA2B189D.title: "Scale Collector"
+	quest.39D026CB4E1FA77B.quest_desc: [
+		"The Ender Guardian lives in the Ruined Citadel in the End. It shoots and slams; keep moving."
+	]
 	quest.39D026CB4E1FA77B.title: "Wasn't That a Shulker?"
+	quest.3A67322131B78303.quest_desc: [
+		"Tame a Candicorn by feeding it a Caramel Apple."
+	]
 	quest.3A67322131B78303.title: "Rainbows and Candicorns"
 	quest.3A77EE67F11C01BB.quest_desc: [
 		"Trade with a Hooligan to get the Book of Dragons. It fills in as you learn about each species."
@@ -176,44 +419,113 @@
 	]
 	quest.3A77EE67F11C01BB.quest_subtitle: "Find, train and fly"
 	quest.3A77EE67F11C01BB.title: "The Book of Dragons"
+	quest.3AA623E17E993680.quest_desc: [
+		"The Smeltery smelts ore for you, and higher levels give extra output."
+	]
 	quest.3AA623E17E993680.title: "Smelts Good"
 	quest.3ADCB6ED63520E63.quest_desc: [
 		"Eat one of every meal. A long one, best done together over many sessions."
 	]
 	quest.3ADCB6ED63520E63.title: "Master Chef"
+	quest.3BF37D5DF873B3EA.quest_desc: [
+		"Pizza is a feast-style meal: place it and share the slices."
+	]
 	quest.3BF37D5DF873B3EA.title: "Pizza Night"
+	quest.3BFF6951FC67F304.quest_desc: [
+		"Skor the Yeti roams snowy peaks. Its charges hit hard, so sidestep and counter."
+	]
 	quest.3BFF6951FC67F304.title: "Lost in the Snow"
+	quest.3C925384763CF320.quest_desc: [
+		"Summon the Leviathan in the Sunken City. Underwater fight: bring water breathing and Depth Strider."
+	]
 	quest.3C925384763CF320.title: "A Multidimensional Predator"
+	quest.3CBCB1B2C5DE9FC2.quest_desc: [
+		"A Skillet cooks food quickly on a heat source and doubles as a decent weapon."
+	]
 	quest.3CBCB1B2C5DE9FC2.title: "Sizzling Hot!"
+	quest.3CF99FBD5FE68075.quest_desc: [
+		"The Abyssal Chasm is a deep underwater cave. Bring water breathing and light."
+	]
 	quest.3CF99FBD5FE68075.title: "Beyond the Sea"
+	quest.3DFB805D3D8334AA.quest_desc: [
+		"Trade with a tavern cartographer for a map that leads to an adventure."
+	]
 	quest.3DFB805D3D8334AA.title: "Call for Adventure"
 	quest.3E04F14D14883171.quest_desc: [
 		"Taverns sell maps to more adventures."
 	]
 	quest.3E04F14D14883171.title: "Safe Haven"
+	quest.3E760CD927EB5112.quest_desc: [
+		"The Inscription Table puts scrolls into spell books. Craft one early."
+	]
 	quest.3E760CD927EB5112.title: "Quaint Scribe"
+	quest.3EC8C2D85DF733EE.quest_desc: [
+		"Take off on a dragon. Practise flying somewhere open before trying mountains or caves."
+	]
 	quest.3EC8C2D85DF733EE.title: "Nice and Slow"
+	quest.3F1B2DB383D1943C.quest_desc: [
+		"The Soul Forge is a Nether fortress of monsters, home of the Netherite Monstrosity."
+	]
 	quest.3F1B2DB383D1943C.title: "Where the Monstrous Be Forged"
+	quest.402892C6E3097D0B.quest_desc: [
+		"Keep the builder supplied until the Builder's Hut is finished. Check the clipboard for what's missing."
+	]
 	quest.402892C6E3097D0B.title: "First Hut"
+	quest.41AA4B2B272CBAC3.quest_desc: [
+		"The Luxtructosaurus is a huge undead dinosaur summoned with an Ominous Catalyst. Bring a group."
+	]
 	quest.41AA4B2B272CBAC3.title: "The End... of the Beginning"
+	quest.421387AFBF6CEAC8.quest_desc: [
+		"The Hydra lives in a lava lair in the Fire Swamp. Aim for its heads when they open their mouths."
+	]
 	quest.421387AFBF6CEAC8.title: "Hydra Slayer"
 	quest.4234AA26DD82B635.quest_desc: [
 		"Wild cabbages, tomatoes, onions and rice grow around the world. Break them for seeds."
 	]
 	quest.4234AA26DD82B635.title: "Crops of the Wild"
+	quest.4372370B9910650B.quest_desc: [
+		"Right-click stripped logs with Brass Ingots for Brass Casing."
+	]
 	quest.4372370B9910650B.title: "The Brass Age"
+	quest.43C659924C09901B.quest_desc: [
+		"Guard Towers hire guards to protect colonists from raids and night mobs."
+	]
 	quest.43C659924C09901B.title: "Defence Is the Best Defence"
+	quest.446803847939906D.quest_desc: [
+		"Use a belt item on two shafts to connect them. Belts move items and pass rotation along."
+	]
 	quest.446803847939906D.title: "Kelp Drive"
+	quest.451095AE4AC0465D.quest_desc: [
+		"See a dinosaur in the Primordial Caves."
+	]
 	quest.451095AE4AC0465D.title: "Life Finds a Way"
+	quest.45A570EAC844C21C.quest_desc: [
+		"Ink is made at an Alchemist Cauldron and is used to craft scrolls. Better ink makes stronger scrolls."
+	]
 	quest.45A570EAC844C21C.title: "Tools of the Trade"
+	quest.45AFB8E62B5303B1.quest_desc: [
+		"The Enchanted Spell Book is a strong general-purpose book."
+	]
 	quest.45AFB8E62B5303B1.title: "Master Enchanter"
+	quest.45BE8026BBB0C39D.quest_desc: [
+		"The Lifestealer drains your health to heal itself. Burst damage works better than chip damage."
+	]
 	quest.45BE8026BBB0C39D.title: "Horror Under the Mantle"
+	quest.45CDBBA05BEB0894.quest_desc: [
+		"Upgrade the Town Hall to level 5. Mostly for looks, but it's a fine centerpiece."
+	]
 	quest.45CDBBA05BEB0894.title: "The Masterpiece Centerpiece"
+	quest.462CF54B4612C984.quest_desc: [
+		"The Harbinger sleeps in the Ancient Factory. It's a machine that fires lasers and missiles."
+	]
 	quest.462CF54B4612C984.title: "The Thing of Ancient Civilization"
 	quest.4758142CA4F0D3BC.quest_desc: [
 		"Wild dragons ask for something. Look at what they want and offer it calmly."
 	]
 	quest.4758142CA4F0D3BC.title: "I Could've Sworn You Had Teeth"
+	quest.47EB4A5D5458F244.quest_desc: [
+		"Mine stone with a wooden pickaxe. Stone tools are cheap and last much longer than wood."
+	]
 	quest.47EB4A5D5458F244.title: "Stone Age"
 	quest.48DEF435F2A4492B.quest_desc: [
 		"Craft a Supply Camp (or Supply Ship) and place it. It gives you a chest of starter materials and the Build Tool."
@@ -222,6 +534,9 @@
 	]
 	quest.48DEF435F2A4492B.quest_subtitle: "MineColonies"
 	quest.48DEF435F2A4492B.title: "Start a Colony"
+	quest.4B6237FD84513259.quest_desc: [
+		"Colonists ask for materials and tools. Open their request window and hand items over with the buttons."
+	]
 	quest.4B6237FD84513259.title: "Fulfillment Comes Cheap"
 	quest.4B7CC4C54CBEFF62.quest_desc: [
 		"Create is about building machines that move. Andesite Alloy (andesite + iron nuggets) is the first thing you need."
@@ -234,56 +549,170 @@
 		"Tame a Night Fury. Good luck: they are the rarest of all."
 	]
 	quest.4B7E9E4346B2AA0B.title: "Lightning and Death"
+	quest.4B8C656C0B642B23.quest_desc: [
+		"A Library trains colonists' skills so they work faster and better."
+	]
 	quest.4B8C656C0B642B23.title: "Higher Learning"
+	quest.4B9709C92AF45429.quest_desc: [
+		"The Ur-Ghast waits at the top of the Dark Tower. Use the ghast traps to bring it down."
+	]
 	quest.4B9709C92AF45429.title: "Tears of Fire"
+	quest.4BBA4CFC5D3111F4.quest_desc: [
+		"Summon Maledictus in the Frosted Prison. It's a cursed warrior that hits hard and fast."
+	]
 	quest.4BBA4CFC5D3111F4.title: "Crusade Against Curse"
+	quest.4D0FE2F774CA326C.quest_desc: [
+		"Scylla, the Storm Empress, rules the Acropolis in the sky. Watch for lightning."
+	]
 	quest.4D0FE2F774CA326C.title: "The Calm After the Storm"
+	quest.4D96A41B86E520E3.quest_desc: [
+		"Plant every kind of food crop you can find, from vanilla vegetables to wild tomatoes, cabbages, onions and rice."
+	]
 	quest.4D96A41B86E520E3.title: "Crop Rotation"
+	quest.512C18AB1A42D63E.quest_desc: [
+		"The Forsaken is the Forlorn Hollows' most dangerous creature. Fight it in good light."
+	]
 	quest.512C18AB1A42D63E.title: "Demonslayer"
+	quest.51D590D231EBBF4F.quest_desc: [
+		"The Acropolis floats high above the ocean. You'll need a way to get up there."
+	]
 	quest.51D590D231EBBF4F.title: "Why in the Sky?"
+	quest.51FF831FBEA9FBF0.quest_desc: [
+		"A Tavern houses your first colonists and lets visitors come by to be recruited."
+	]
 	quest.51FF831FBEA9FBF0.title: "Any Shelter Will Do"
+	quest.529FE54174930B28.quest_desc: [
+		"Zanite gems are found in Aether stone. Zanite tools get stronger as they wear down."
+	]
 	quest.529FE54174930B28.title: "Exotic Hardware"
+	quest.54606E040A37479D.quest_desc: [
+		"The Ancient Factory is a strange buried machine complex. The Harbinger sleeps inside."
+	]
 	quest.54606E040A37479D.title: "Out-of-Place"
 	quest.548F3F706F44F865.quest_desc: [
 		"Lord Pumpkinhead rides out on dark nights. Listen for the laughter."
 	]
 	quest.548F3F706F44F865.title: "Last Night"
+	quest.55A678D1CB28E51D.quest_desc: [
+		"Craft a Cave Biome Map, or buy one from a cartographer. It points to the nearest rare cave biome."
+	]
 	quest.55A678D1CB28E51D.title: "The Journey Begins"
+	quest.55E5B458966C2461.quest_desc: [
+		"Gravitite blocks float upward. Enchant them at the Altar."
+	]
 	quest.55E5B458966C2461.title: "Pink Is the New Blue"
+	quest.568C3008DC5B7A3C.quest_desc: [
+		"The Arcane Anvil upgrades spells and gear with upgrade orbs."
+	]
 	quest.568C3008DC5B7A3C.title: "It's Purple!"
+	quest.56F25571D3F655B1.quest_desc: [
+		"Iron ore is common in caves and mountains. Smelt it in a furnace, or a blast furnace for double speed."
+	]
 	quest.56F25571D3F655B1.title: "Iron Age"
+	quest.5719CE7817765CDE.quest_desc: [
+		"Place a Builder's Hut with the Build Tool and let a colonist become your builder. Every hut starts here."
+	]
 	quest.5719CE7817765CDE.title: "The Builder Begins"
+	quest.571F51F62D1E8556.quest_desc: [
+		"The Magnetic Caves are full of metal and magnets."
+	]
 	quest.571F51F62D1E8556.title: "Opposites Attract"
+	quest.57560129A7F12188.quest_desc: [
+		"Woodland mansions hide deep in dark forests. Explorer maps from cartographers point the way."
+	]
 	quest.57560129A7F12188.title: "Deep in the Dark Woodland"
+	quest.575B23D6BEB5999F.quest_desc: [
+		"Catch a Blaze in an empty Blaze Burner. Fuel it under a Basin to heat recipes."
+	]
 	quest.575B23D6BEB5999F.title: "Sentient Fireplace"
+	quest.597CDE3ED9E23047.quest_desc: [
+		"Nether keeps are big concrete strongholds."
+	]
 	quest.597CDE3ED9E23047.title: "Concrete Halls"
 	quest.5A499236505F5C16.quest_desc: [
 		"Feasts like Roast Chicken or Shepherd's Pie are placed down and shared. Great for game night."
 	]
 	quest.5A499236505F5C16.title: "A Glorious Feast"
+	quest.5A7031C6E541831F.quest_desc: [
+		"Defeat every Dungeons and Taverns miniboss once."
+	]
 	quest.5A7031C6E541831F.title: "Dungeon Master"
+	quest.5B88F6586714B69A.quest_desc: [
+		"Reach 25 colonists. Happiness, food and housing all matter at this size."
+	]
 	quest.5B88F6586714B69A.title: "Hamlet"
+	quest.5BC60785B13A53CA.quest_desc: [
+		"Blue Aerclouds bounce you high into the air. Great for getting around."
+	]
 	quest.5BC60785B13A53CA.title: "To Infinity and Beyond!"
+	quest.5BE431D2ACC9C5B6.quest_desc: [
+		"Place a boss trophy on the pedestal in the Dark Forest ruins to claim your title."
+	]
 	quest.5BE431D2ACC9C5B6.title: "Trophied Champion"
+	quest.5BE815945258B370.quest_desc: [
+		"The Trident Trial Monument is underwater. Bring water breathing."
+	]
 	quest.5BE815945258B370.title: "Breathtaking"
+	quest.5E1358C188F1AB15.quest_desc: [
+		"The Copper Backtank stores air for diving gear and powers some tools. Fill it next to a running shaft."
+	]
 	quest.5E1358C188F1AB15.title: "Pressure to Go"
+	quest.5E948EC177ED1310.quest_desc: [
+		"Crushing Wheels come in pairs spinning toward each other. They process faster and give more output than a Millstone."
+	]
 	quest.5E948EC177ED1310.title: "Wheels of Destruction"
+	quest.5FFBF7832DC3C202.quest_desc: [
+		"The Spider Queen waits in the Toxic Lair in swamps. Bring milk or antidotes for poison."
+	]
 	quest.5FFBF7832DC3C202.title: "Detoxing the Toxic Lair"
 	quest.60022D113E70D53B.quest_desc: [
 		"Rare, huge cave biomes hide deep underground. Cartographers sell Cave Biome Maps that point to them."
 	]
-	quest.60022D113E70D53B.quest_subtitle: "Five hidden cave biomes"
+	quest.60022D113E70D53B.quest_subtitle: "Six hidden cave biomes"
 	quest.60022D113E70D53B.title: "There Is a Secret World"
+	quest.60E7AE606456030C.quest_desc: [
+		"Find the Lamp of Cinders in the Troll Caves. It burns away the thorn barriers."
+	]
 	quest.60E7AE606456030C.title: "I Wish for More Burning"
+	quest.61CFA8AF0AFCD432.quest_desc: [
+		"The Warehouse is central storage. Colonists pull materials from it automatically."
+	]
 	quest.61CFA8AF0AFCD432.title: "Central Storage"
+	quest.61D5C9B31FC36320.quest_desc: [
+		"Rich Soil makes crops grow faster and lets mushrooms grow into Mushroom Colonies."
+	]
 	quest.61D5C9B31FC36320.title: "Plant Food"
+	quest.621AC4D81975A9D7.quest_desc: [
+		"The Obsidilith is a pillar boss in the End. Watch its attack patterns and don't fall off."
+	]
 	quest.621AC4D81975A9D7.title: "Obsidian Obliterator"
+	quest.63136FEDB1DCAF3F.quest_desc: [
+		"Illager manors are large houses full of illagers and good loot."
+	]
 	quest.63136FEDB1DCAF3F.title: "Mind Your Manors"
+	quest.6389CC19C69CE41D.quest_desc: [
+		"Build a Farm and place a Field (scarecrow) to mark where the farmer works."
+	]
 	quest.6389CC19C69CE41D.title: "Have a Field Day"
+	quest.63BBB8FC52FAD13C.quest_desc: [
+		"Rose Quartz is made from quartz and redstone. Polish it with sandpaper or a Mechanical Saw, then craft Electron Tubes."
+	]
 	quest.63BBB8FC52FAD13C.title: "Supercharged"
+	quest.63D1EDCA44410F82.quest_desc: [
+		"Get close enough to see a dragon. Dragons are rare here, so tell everyone when you spot one."
+	]
 	quest.63D1EDCA44410F82.title: "We Have Dragons"
+	quest.64906A5F9661261D.quest_desc: [
+		"Reach 5 colonists. More housing means more people."
+	]
 	quest.64906A5F9661261D.title: "Hometown"
+	quest.650920590D2D7B79.quest_desc: [
+		"Mix copper and zinc in a heated Mixer and Basin. Brass unlocks the more advanced machines."
+	]
 	quest.650920590D2D7B79.title: "Real Alloys"
+	quest.6532F17C88B857EB.quest_desc: [
+		"The Sculptor lives at the top of tall stone peaks. Climb its pillars without falling to finish the challenge."
+	]
 	quest.6532F17C88B857EB.title: "You Must Believe"
 	quest.6645F0DA1FE57AA5.quest_desc: [
 		"Make a 2x2 pool of water ringed with flowers, then throw in a diamond to open the portal."
@@ -292,55 +721,178 @@
 	]
 	quest.6645F0DA1FE57AA5.quest_subtitle: "A forest of bosses"
 	quest.6645F0DA1FE57AA5.title: "Into the Twilight"
+	quest.668CA807C2EA1001.quest_desc: [
+		"A Forester's Hut supplies wood for every other building. Give the forester saplings to replant."
+	]
 	quest.668CA807C2EA1001.title: "Chop Chop"
+	quest.66AFCB1D8BEF81AD.quest_desc: [
+		"Craft any piece of iron armor. A full set makes early caves and night fights far less scary."
+	]
 	quest.66AFCB1D8BEF81AD.title: "Suit Up"
+	quest.66D11C2CF9DE13C9.quest_desc: [
+		"The Naga lives in a stone courtyard. Fight on the open ground and strike when it stops charging."
+	]
 	quest.66D11C2CF9DE13C9.title: "Time to Even the Scales"
+	quest.66F4BF95F66AAA72.quest_desc: [
+		"Tame one dragon of every species. The biggest dragon goal in the pack."
+	]
 	quest.66F4BF95F66AAA72.title: "The Soul of a Dragon"
+	quest.670917BD1A0089C6.quest_desc: [
+		"Helvar, the Underworld Knight, is heavily armored and hits hard. Bring your best armor and healing."
+	]
 	quest.670917BD1A0089C6.title: "Back Into Hell!"
+	quest.673342357783DF79.quest_desc: [
+		"Make a cheese wheel with the Keg (check JEI for the steps) and let it ripen. One wheel cuts into many wedges."
+	]
 	quest.673342357783DF79.title: "Say Cheese"
+	quest.679861EC5267C2D1.quest_desc: [
+		"The Stove is a tidy heat source for pots and skillets, and it can grill food on top."
+	]
 	quest.679861EC5267C2D1.title: "Proper Kitchen"
+	quest.67ACAB2C0EA070EE.quest_desc: [
+		"Swamp villages are built on stilts over the water. Witches may be nearby."
+	]
 	quest.67ACAB2C0EA070EE.title: "Bewitched"
+	quest.683DE15C62F879A7.quest_desc: [
+		"Place a Moa Egg in an Incubator with fuel and wait for it to hatch. Moas can be ridden."
+	]
 	quest.683DE15C62F879A7.title: "Until They Hatch!"
+	quest.687D67D58641A6F2.quest_desc: [
+		"The Netherite Monstrosity waits in the Soul Forge in the Nether. Bring fire resistance and lots of healing."
+	]
 	quest.687D67D58641A6F2.title: "The Broken Nether's Warmachine"
+	quest.68DA290CDB131F59.quest_desc: [
+		"The Primordial Caves are home to dinosaurs. Many are friendly, some are not."
+	]
 	quest.68DA290CDB131F59.title: "The Cave That Time Forgot"
+	quest.68F6AE7342F1873F.quest_desc: [
+		"Craft the Naga Scale tunic and leggings. Good early armor for the forest."
+	]
 	quest.68F6AE7342F1873F.title: "Naga Armorer"
+	quest.68F6F38B9DDCEDC7.quest_desc: [
+		"An Ancient Guardian lurks underwater in a Dungeons and Taverns structure. Water breathing and Respiration help."
+	]
 	quest.68F6F38B9DDCEDC7.title: "Abysmally Ancient"
+	quest.69977083BB823BC1.quest_desc: [
+		"Rice must be planted in water one block deep. Harvest the panicles and turn them into rice."
+	]
 	quest.69977083BB823BC1.title: "Dipping Your Roots"
 	quest.6A15FE020BE72502.quest_desc: [
 		"The Ferrous Wroughtnaut sleeps in a small underground chamber. Hit it in the back when it gets its axe stuck."
 	]
 	quest.6A15FE020BE72502.title: "Just a Flesh Wound"
+	quest.6A5F8D23764B2D2E.quest_desc: [
+		"Summon Ignis in the Burning Arena in the Nether. One of the hardest fights in the pack."
+	]
 	quest.6A5F8D23764B2D2E.title: "The Extinguished Fire"
+	quest.6B4977482863C292.quest_desc: [
+		"Put a Mechanical Mixer over a Basin to combine ingredients automatically."
+	]
 	quest.6B4977482863C292.title: "Mixing It Up"
+	quest.6B503C395E04159A.quest_desc: [
+		"Sleep in a bed in the Aether. Spawn points there are risky, so be careful."
+	]
 	quest.6B503C395E04159A.title: "A Well Earned Rest"
+	quest.6B9632A5C24CFFF6.quest_desc: [
+		"Precision Mechanisms are made in several steps on a Sequenced Assembly line. Check JEI for the exact steps."
+	]
 	quest.6B9632A5C24CFFF6.title: "Complex Curiosities"
+	quest.6B9DC9547631ABFE.quest_desc: [
+		"Sleep in a bed to skip the night and set your spawn point. On the server, everyone online has to sleep."
+	]
 	quest.6B9DC9547631ABFE.title: "Sweet Dreams"
+	quest.6C1ED76E04261C2E.quest_desc: [
+		"Dodge in mid-air while riding a dragon. It's useful in fights."
+	]
 	quest.6C1ED76E04261C2E.title: "Position Four"
+	quest.6CB9A1F363A3ED7E.quest_desc: [
+		"A full set of Gravitite armor lets you jump much higher."
+	]
 	quest.6CB9A1F363A3ED7E.title: "Defying Gravity"
+	quest.6D46D0F4C49460E9.quest_desc: [
+		"The Cursed Pyramid is a desert pyramid hiding a boss under suspicious sand."
+	]
 	quest.6D46D0F4C49460E9.title: "Desert Pyramid Revamped"
+	quest.6DC5CAE2800D51D0.quest_desc: [
+		"Some illagers carry a unique spell book. Raids and mansions are good places to look."
+	]
 	quest.6DC5CAE2800D51D0.title: "Grimoire of Evokation"
+	quest.6F5B49AE3B67E2C9.quest_desc: [
+		"Upgrade diamond armor with netherite ingots and an upgrade template at a Smithing Table. You need all four pieces."
+	]
 	quest.6F5B49AE3B67E2C9.title: "Cover Me in Debris"
+	quest.6F7EDDA4AD1F397D.quest_desc: [
+		"Packagers box items into cardboard packages for the new logistics system: frogports, chain conveyors and stock tickers."
+	]
 	quest.6F7EDDA4AD1F397D.title: "Post Production"
+	quest.6FFE13360901FE24.quest_desc: [
+		"Place four soul sand in a T and three wither skeleton skulls on top. Fight it underground or far from home."
+	]
 	quest.6FFE13360901FE24.title: "Withering Heights"
+	quest.70E99BCBBE0AE1DB.quest_desc: [
+		"Bind your dragon to a Rattlestaff or Dragon Whistle so you can call it."
+	]
 	quest.70E99BCBBE0AE1DB.title: "I Alone Control the Dragons"
+	quest.720FD1906A64912B.quest_desc: [
+		"Hunt some of the Twilight Forest's animals: deer, boars, bighorn sheep and more."
+	]
 	quest.720FD1906A64912B.title: "The Silence of the Forest"
+	quest.727991A57FD53643.quest_desc: [
+		"The Frosted Prison is buried in snowy lands. Maledictus is locked inside."
+	]
 	quest.727991A57FD53643.title: "Jail of Cold"
+	quest.732C6B2E5C0343D3.quest_desc: [
+		"Equip a spell book in its slot, then use the spell keys to pick and cast spells."
+	]
 	quest.732C6B2E5C0343D3.title: "Magery"
+	quest.738A7F4A5C90076E.quest_desc: [
+		"Defeat the Knight Phantoms in the Goblin Stronghold to unlock the Dark Tower."
+	]
 	quest.738A7F4A5C90076E.title: "Carminite Acclimation"
+	quest.73F724F53AC8A559.quest_desc: [
+		"Step inside a dragon roost. Be careful: the dragons living there may not want visitors."
+	]
 	quest.73F724F53AC8A559.title: "Roost Discoverer"
 	quest.74AD3A6178803170.quest_desc: [
 		"Build a frame of glowstone and light it with a water bucket. Don't fall off the edge."
 	]
 	quest.74AD3A6178803170.quest_subtitle: "Islands in the sky"
 	quest.74AD3A6178803170.title: "Hostile Paradise"
+	quest.74E28D5B066E74D2.quest_desc: [
+		"Learn most of the facts about one dragon species. Watching and interacting with dragons fills the book."
+	]
 	quest.74E28D5B066E74D2.title: "Kill on Sight"
+	quest.753B3A5E5D52FC9C.quest_desc: [
+		"Barracks hold many guards in a small space. A big step for defending a large colony."
+	]
 	quest.753B3A5E5D52FC9C.title: "Take Arms!"
+	quest.75CF0B215D2208CB.quest_desc: [
+		"Sirok the Sandworm bursts out of desert sand. Stand on solid stone if you can."
+	]
 	quest.75CF0B215D2208CB.title: "The Beast Below"
+	quest.75F45BD61A2B7348.quest_desc: [
+		"The Scroll Forge writes new scrolls from ink, paper and focus items."
+	]
 	quest.75F45BD61A2B7348.title: "New Age Librarian"
+	quest.76061A58F4E2FB2B.quest_desc: [
+		"Nerakyss the Kraken lives in deep oceans. Water breathing is a must."
+	]
 	quest.76061A58F4E2FB2B.title: "Terror of the Depths"
+	quest.76073C45B8D43F04.quest_desc: [
+		"The Silver Dungeon floats among the clouds. The Valkyrie Queen waits inside."
+	]
 	quest.76073C45B8D43F04.title: "Dethroned"
+	quest.761BCE55A39A5A0A.quest_desc: [
+		"A Millstone grinds ores, flowers and more. Crushed ores give extra nuggets when washed or smelted."
+	]
 	quest.761BCE55A39A5A0A.title: "Embrace the Grind"
+	quest.7641BA2ABF088B42.quest_desc: [
+		"Dragon plushies are cute collectibles. Check JEI for how to get each one, then pick one up."
+	]
 	quest.7641BA2ABF088B42.title: "A Friend to Hug"
+	quest.76898B6E849A9602.quest_desc: [
+		"Hooligans are wandering traders who deal in dragon goods. Trade with one to unlock their stock."
+	]
 	quest.76898B6E849A9602.title: "Meet the Hooligans"
 	quest.76D457D25B4FF52E.quest_desc: [
 		"Glue blocks to a Mechanical Bearing or Piston, add drills or harvesters, and you have a moving farm or tunnel bore."
@@ -355,18 +907,57 @@
 	]
 	quest.770BD133CED62CD3.quest_subtitle: "Your goal board"
 	quest.770BD133CED62CD3.title: "Welcome to Dragonhearth"
+	quest.7854908BF60F24A1.quest_desc: [
+		"Bastions are big blackstone castles full of piglins and gold. Wear one piece of gold armor so piglins stay calm."
+	]
 	quest.7854908BF60F24A1.title: "Those Were the Days"
+	quest.78D4CC8949370377.quest_desc: [
+		"Build a Fluid Tank, heat it with Blaze Burners, pump in water and attach Steam Engines. This is the strongest power source."
+	]
 	quest.78D4CC8949370377.title: "The Powerhouse"
+	quest.793923E1EF799AAD.quest_desc: [
+		"The Candy Cavity is made of sweets. Some of the candy creatures are less sweet than they look."
+	]
 	quest.793923E1EF799AAD.title: "Pure Imagination"
+	quest.79EBC7F3CCFDCBB7.quest_desc: [
+		"Brew mead in the Keg (check JEI for the recipe). Fermenting takes time, so come back later."
+	]
 	quest.79EBC7F3CCFDCBB7.title: "Sweet Mead"
+	quest.7A6FD0AD5E6FD5F2.quest_desc: [
+		"Hold on while a wild dragon bucks. If you stay on long enough, it calms down."
+	]
 	quest.7A6FD0AD5E6FD5F2.title: "Dragon Rider"
+	quest.7C38156801B5DF29.quest_desc: [
+		"Dig the suspicious sand in the Cursed Pyramid to wake the Ancient Remnant."
+	]
 	quest.7C38156801B5DF29.title: "Death Finds a Way"
+	quest.7C643A36B4FAE0D1.quest_desc: [
+		"Krampus comes for players who cause too much mischief. Be ready when he does."
+	]
 	quest.7C643A36B4FAE0D1.title: "Wrong Santa"
+	quest.7C6EF40774FFC2EE.quest_desc: [
+		"The Ironbound Tome holds even more spells and adds spell power."
+	]
 	quest.7C6EF40774FFC2EE.title: "Knowledge Unchained"
+	quest.7CFA75109841147A.quest_desc: [
+		"Studying a dragon adds facts to the Book of Dragons. Open the book to see what you've learned."
+	]
 	quest.7CFA75109841147A.title: "Everything We Know Is Wrong"
+	quest.7DB4D0CE6E9CC693.quest_desc: [
+		"Legendary ink is the best ink. It makes the most powerful scrolls."
+	]
 	quest.7DB4D0CE6E9CC693.title: "Premium!"
+	quest.7DC2CBEEC3BCD14F.quest_desc: [
+		"Find an End City with an End Ship on the outer End islands. The elytra hangs inside the ship."
+	]
 	quest.7DC2CBEEC3BCD14F.title: "Sky's the Limit"
+	quest.7EF490AC9362C714.quest_desc: [
+		"The Alpha Yeti lives in a cave in the snowy forest. Its fur keeps you warm on the Glacier."
+	]
 	quest.7EF490AC9362C714.title: "Alpha Fur"
+	quest.7F53C0207006965F.quest_desc: [
+		"Right-click stripped logs with Andesite Alloy to make Andesite Casing. Many basic machines need it."
+	]
 	quest.7F53C0207006965F.title: "The Andesite Age"
 	task.1165ACCA5905082C.title: "Find and activate a waystone"
 	task.220B484BE47A7B76.title: "Read this"
