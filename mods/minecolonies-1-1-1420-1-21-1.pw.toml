@@ -1,0 +1,8 @@
+name = "minecolonies-1.1.1420-1.21.1.jar"
+filename = "minecolonies-1.1.1420-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9624/268/minecolonies-1.1.1420-1.21.1.jar"
+hash-format = "sha1"
+hash = "46f43eb5fa9a5164c83e2d18523cce6d4211d15b"

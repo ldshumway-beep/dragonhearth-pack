@@ -1,0 +1,8 @@
+name = "petrichor-neoforge-1.21.1-1.7.0.jar"
+filename = "petrichor-neoforge-1.21.1-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Pocky-l/petrichor/releases/download/v1.7.0/petrichor-neoforge-1.21.1-1.7.0.jar"
+hash-format = "sha1"
+hash = "6d00366fcf0f4dceeff3d06a6d5637f3893d191b"

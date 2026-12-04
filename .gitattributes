@@ -1,0 +1,2 @@
+# Store every file byte-for-byte: index.toml holds hashes of the exact bytes.
+* -text

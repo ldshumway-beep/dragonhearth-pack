@@ -1,0 +1,8 @@
+name = "faunaengine-1.2+1.21.1-neoforge.jar"
+filename = "faunaengine-1.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/94WRYNtT/versions/nJoo5qQS/faunaengine-1.2%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "78cc3f3eb6d7388a4ff71aad9660646c274d99c1"

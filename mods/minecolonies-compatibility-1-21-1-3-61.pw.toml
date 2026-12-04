@@ -1,0 +1,8 @@
+name = "MineColonies_Compatibility-1.21.1-3.61.jar"
+filename = "MineColonies_Compatibility-1.21.1-3.61.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9454/723/MineColonies_Compatibility-1.21.1-3.61.jar"
+hash-format = "sha1"
+hash = "ec4af5d66325e9883a7cb63d45412af420c1770a"

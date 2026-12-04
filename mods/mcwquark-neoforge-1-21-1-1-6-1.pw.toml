@@ -1,0 +1,8 @@
+name = "mcwquark-neoforge-1.21.1-1.6.1.jar"
+filename = "mcwquark-neoforge-1.21.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uLtxXFVm/versions/30Ayywkn/mcwquark-neoforge-1.21.1-1.6.1.jar"
+hash-format = "sha1"
+hash = "bae1b14bb192611246db46f369abe0a37132d58b"

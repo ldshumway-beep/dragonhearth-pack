@@ -1,0 +1,8 @@
+name = "createcolonies-2.0.7.jar"
+filename = "createcolonies-2.0.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8956/260/createcolonies-2.0.7.jar"
+hash-format = "sha1"
+hash = "7531c2a1aedf5dffa2389a46eab950a99e897e4f"

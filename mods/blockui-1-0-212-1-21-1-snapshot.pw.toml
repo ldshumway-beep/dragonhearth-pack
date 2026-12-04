@@ -1,0 +1,8 @@
+name = "blockui-1.0.212-1.21.1-snapshot.jar"
+filename = "blockui-1.0.212-1.21.1-snapshot.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9137/5/blockui-1.0.212-1.21.1-snapshot.jar"
+hash-format = "sha1"
+hash = "985b739fb0e01ad0bc559c5cd41be45de5cfe2bf"

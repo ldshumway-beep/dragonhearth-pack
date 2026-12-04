@@ -1,0 +1,8 @@
+name = "muchmoredungeons-neoforge-1.21.1-2.0.1.jar"
+filename = "muchmoredungeons-neoforge-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ydBxwDBa/versions/UVY2JEM6/muchmoredungeons-neoforge-1.21.1-2.0.1.jar"
+hash-format = "sha1"
+hash = "f52c8d84be5a93dbb306526b07bae3c5146209be"

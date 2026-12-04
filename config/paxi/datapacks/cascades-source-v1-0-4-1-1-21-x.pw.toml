@@ -1,0 +1,8 @@
+name = "cascades-source-v1.0.4.1-1.21.x.zip"
+filename = "cascades-source-v1.0.4.1-1.21.x.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Crystalis7/Hybrid-Beta/releases/download/source-v1.0.4.1%2F1.21.x/cascades-source-v1.0.4.1-1.21.x.zip"
+hash-format = "sha1"
+hash = "e22922f7ddfd280f2ccb88695bc982664d591860"

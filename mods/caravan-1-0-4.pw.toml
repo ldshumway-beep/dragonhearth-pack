@@ -1,0 +1,8 @@
+name = "caravan-1.0.4.jar"
+filename = "caravan-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wXzYrSPr/versions/QSEiXNSO/caravan-1.0.4.jar"
+hash-format = "sha1"
+hash = "f821ba51a1d697080a828874e7dba8911a71ded1"

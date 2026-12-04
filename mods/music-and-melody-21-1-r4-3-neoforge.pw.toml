@@ -1,0 +1,8 @@
+name = "music-and-melody-21.1-r4.3-neoforge.jar"
+filename = "music-and-melody-21.1-r4.3-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dpNZjlVi/versions/rRfCdGZd/music-and-melody-21.1-r4.3-neoforge.jar"
+hash-format = "sha1"
+hash = "91343c734e17efdc074ddf35a6c39761dfcecc70"

@@ -1,0 +1,8 @@
+name = "champions-neoforge-21.1.1.7.jar"
+filename = "champions-neoforge-21.1.1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VJZc5cJx/versions/OQnVOM7w/champions-neoforge-21.1.1.7.jar"
+hash-format = "sha1"
+hash = "eb7a917f0b50481ece21ec49b3640c0494546bc0"

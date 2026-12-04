@@ -1,0 +1,8 @@
+name = "minecolonies-mages-v2.3-neoforge-1.21.1.jar"
+filename = "minecolonies-mages-v2.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8441/293/minecolonies-mages-v2.3-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "2fc514e3b73ee3d22c267fa22a57d900054e833e"
