@@ -1,0 +1,9 @@
+# Dragonhearth defaults for FTB Essentials (copied to config/ftbessentials.snbt on first start)
+{
+	teleportation: {
+		back: {
+			# 45 minutes between uses of /back
+			cooldown: 2700
+		}
+	}
+}

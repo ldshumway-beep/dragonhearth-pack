@@ -90,6 +90,10 @@ file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "cc48b0108fecb1c40a84161cc49b18abf04deaab5b10fb6ccfdce9a28064473b"
 
 [[files]]
+file = "defaultconfigs/ftbessentials-server.snbt"
+hash = "badb42e0907079fe1b7430f8ebfc1c0f9130484e66f20f147d9c89e865c8fea9"
+
+[[files]]
 file = "mods/addonslib-neoforge-1-21-1-1-14.pw.toml"
 hash = "5aada8bc70d126844dae9a1802a24ac91b285f05ad34d7276d2f205f75f9f24a"
 metafile = true
