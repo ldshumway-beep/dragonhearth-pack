@@ -311,6 +311,11 @@ hash = "38b93342b867f8bd95912426683fdb640f10ea27b170c7565439301f4e5820fc"
 metafile = true
 
 [[files]]
+file = "mods/enough-folders.pw.toml"
+hash = "a57cd6b2f303b8aaf0eeca6438bc08152427f1ed73d188c4457db612e129eb80"
+metafile = true
+
+[[files]]
 file = "mods/entityculling-neoforge-1-12-1-mc1-21-1.pw.toml"
 hash = "61c217d92d9898eaee348ac3e8887e5e1709737acd5f7cfdd7e6272b0096b5ad"
 metafile = true

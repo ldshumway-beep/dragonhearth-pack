@@ -1,0 +1,8 @@
+name = "Enough Folders"
+filename = "enoughfolders-1.21.1-neoforge-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9429/496/enoughfolders-1.21.1-neoforge-1.1.0.jar"
+hash-format = "sha1"
+hash = "66926184c50a979df0cc65f3b2c202297496c10c"
