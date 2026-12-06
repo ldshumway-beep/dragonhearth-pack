@@ -1,9 +1,0 @@
-# Dragonhearth sleep tuning: the night speeds up based on the share of overworld players in bed.
-# Roughly: 1 of 5 asleep ~90 s, 1 of 4 ~80 s, half ~45 s, 3 of 4 ~25 s, everyone ~10 s.
-[sleep]
-	enableSleepFeature = true
-	sleepSpeedMax = 55.0
-	sleepSpeedMin = 4.0
-	sleepSpeedAll = -1.0
-	sleepSpeedCurve = 0.15
-	ratioPlayersForSleep = 0.0

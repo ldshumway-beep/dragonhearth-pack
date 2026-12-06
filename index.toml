@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/betterdays-common.toml"
-hash = "d02bf96c8cf328b58c7fcb97a02879c1531fd3aa825579fda2c9a293f1690452"
-
-[[files]]
 file = "config/combat_roll/client.json5"
 hash = "5f5c3c0cfdcf590cc0f0b491e0de90e3bb028f0ca4cb7dbe56c5661a9145dd5c"
 
@@ -76,6 +72,10 @@ metafile = true
 [[files]]
 file = "config/paxi/datapacks/dragonhearth-rarer-dragons.zip"
 hash = "6edb3738e1fb14086dcdc077442d4aee8cd19c03358ff0a317db5c92acb79f33"
+
+[[files]]
+file = "config/paxi/datapacks/dragonhearth-sleep.zip"
+hash = "2acc21031a87cb828c915181c6f9e51e349c0941251174b9ab474d9b548588dc"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
@@ -150,11 +150,6 @@ metafile = true
 [[files]]
 file = "mods/bettercombat-neoforge-2-4-0-1-21-1.pw.toml"
 hash = "d425def8a76d769f8f4037bb4dd0e1746f7e00ff9be1c7c743713db91e85b467"
-metafile = true
-
-[[files]]
-file = "mods/betterdays.pw.toml"
-hash = "0f3ffc870df814e83fa6b9aa86ec75d8e91904764f6e51c23a64d7e27d9d91fc"
 metafile = true
 
 [[files]]
