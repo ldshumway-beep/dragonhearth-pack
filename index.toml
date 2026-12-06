@@ -71,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "config/paxi/datapacks/dragonhearth-rarer-dragons.zip"
-hash = "6edb3738e1fb14086dcdc077442d4aee8cd19c03358ff0a317db5c92acb79f33"
+hash = "fad3d192e10616ad41d27abf4ca2887410d068a08c3dd4675d283711b1417f03"
 
 [[files]]
 file = "config/paxi/datapacks/dragonhearth-sleep.zip"
@@ -83,7 +83,7 @@ hash = "0b5161c5f3d3dab23b8daf31e210ae262173cc032600e19ac508a42ecd1037ce"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "e432a76961369ce807d2ab5a25ae989311e526d3a08c27dd51d1541de5df2faf"
+hash = "316e7f5285d446c010385bbb8fc2f4d9f455920aa8d7adfbdc5929cdeaff29e6"
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"

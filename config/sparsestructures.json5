@@ -21,26 +21,26 @@
       "structure": "minecraft:mansion",
       "factor": 2
     },
-    // Dragonhearth: dragon roosts 3x further apart than the global factor 2 (about 9x fewer)
+    // Dragonhearth: dragon roosts 2x further apart than the global factor 2 (about 4x fewer)
     {
       "structure": "bookofdragons:roost_cliff",
-      "factor": 6
+      "factor": 4
     },
     {
       "structure": "bookofdragons:roost_cave",
-      "factor": 6
+      "factor": 4
     },
     {
       "structure": "bookofdragons:roost_glade",
-      "factor": 6
+      "factor": 4
     },
     {
       "structure": "bookofdragons:roost_barrens",
-      "factor": 6
+      "factor": 4
     },
     {
       "structure": "bookofdragons:roost_wetland",
-      "factor": 6
+      "factor": 4
     },
     // add the structures you want to modify in the format:
     // (don't forget to remove "//", and use dots for decimal numbers)
