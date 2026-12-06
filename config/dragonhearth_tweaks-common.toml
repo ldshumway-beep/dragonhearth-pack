@@ -1,0 +1,8 @@
+[creeper]
+	#Limit how far creeper explosions break blocks. Damage and knockback are unchanged.
+	enabled = true
+	#Blocks farther than this many blocks from the centre of a creeper blast are not broken.
+	#Vanilla creepers break blocks out to roughly 3-5 blocks. 0 = creepers break no blocks.
+	# Default: 2.0
+	# Range: 0.0 ~ 16.0
+	blockRadius = 2.0
