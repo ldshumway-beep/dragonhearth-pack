@@ -6,3 +6,8 @@
 	# Default: 2.0
 	# Range: 0.0 ~ 16.0
 	blockRadius = 2.0
+
+[champions]
+	#Only hostile mobs (zombies, skeletons, modded monsters, bosses...) can become Champions.
+	#Fish, bats, farm animals, pets and villagers always stay normal. Needs the Champions mod.
+	hostileOnly = true
