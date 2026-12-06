@@ -330,6 +330,11 @@ hash = "189525fb4a353b93fbf50f211ed5fce5dc7a3624fc1e8303cb94b1703a28253c"
 metafile = true
 
 [[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "55ce0d2e936a1f3f79021cca395e5e511ddaa6f89cb25e48eff170d6747a1e80"
+metafile = true
+
+[[files]]
 file = "mods/ftb-library.pw.toml"
 hash = "4f9cd0568314c0deef2da297d7dd437df439facd29d7188d89f567c71be79cf8"
 metafile = true
