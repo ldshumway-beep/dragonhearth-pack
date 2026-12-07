@@ -1,0 +1,13 @@
+name = "Kiwi"
+filename = "Kiwi-1.21.1-NeoForge-15.8.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/YOY80nwg/Kiwi-1.21.1-NeoForge-15.8.9.jar"
+hash-format = "sha1"
+hash = "493b80073c2effffccf35c9e302bf99db9c84a1c"
+
+[update]
+[update.modrinth]
+mod-id = "ufdDoWPd"
+version = "YOY80nwg"
