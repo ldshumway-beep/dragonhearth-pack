@@ -69,6 +69,11 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "c240fd1670efcee0cacbed9942e5a9226578968d38bc151951349072b331e5bf"
 
 [[files]]
+file = "config/iris.properties"
+hash = "951d9534d7abf39b0cac1a877b8233f8e39a7b4fada13868318c371363508041"
+preserve = true
+
+[[files]]
 file = "config/paxi/datapacks/cascades-source-v1-0-4-1-1-21-x.pw.toml"
 hash = "38590303ec302deddc59bdd9610173df44d014604118297965d8d8350d7e6c43"
 metafile = true
@@ -812,6 +817,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/xaeros-vanilla-gui.pw.toml"
 hash = "ffd2f0ce1787705059cab53a73d6834d63759cda2270465fe0ebbca32f3dd0f6"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bliss-unstable-96306a9.pw.toml"
+hash = "bee6b1171c75e77f5ab94e0ebb4707d7ed8cc557a6763f0e0a844f086238baa1"
 metafile = true
 
 [[files]]

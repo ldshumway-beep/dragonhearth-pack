@@ -1,0 +1,8 @@
+name = "Bliss Unstable 96306a9 (Chocapic13 Shaders edit)"
+filename = "Bliss_Unstable_96306a9_(Chocapic13_Shaders_edit).zip"
+side = "client"
+
+[download]
+url = "https://codeload.github.com/X0nk/Bliss-Shader/zip/96306a98d918ca991be8e1fef2713c8c8379e7ea"
+hash-format = "sha1"
+hash = "74b68192b7214c6bcb84dc95fe4f5312e5df8069"
