@@ -83,7 +83,7 @@ hash = "989e6edaeff42344231ecb01cc57b0b254c05097f4f549ae09f487abb8b0f161"
 
 [[files]]
 file = "config/petrichor-client.toml"
-hash = "c407e7f4787e6f366753fa81c696e65d70f8b77679268bdae02897c6e21220e6"
+hash = "d4f1dafa2be55c7cd2169d6cda98199c0c8319f3bf3be5c20515d84efca37206"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"

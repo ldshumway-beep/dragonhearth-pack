@@ -100,7 +100,7 @@ quality = "HIGH"
 	#Volume of single drops falling from roofs, edges and leaves.
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	dripVolume = 1.0
+	dripVolume = 0.35
 	#Volume of the wind in heavy rain and thunderstorms.
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
