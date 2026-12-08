@@ -115,6 +115,16 @@ file = "defaultconfigs/ftbessentials-server.snbt"
 hash = "badb42e0907079fe1b7430f8ebfc1c0f9130484e66f20f147d9c89e865c8fea9"
 
 [[files]]
+file = "mods/accessories-compat-layer.pw.toml"
+hash = "77cfd34e2baa620cf28e8f538bf82fd5213934ecd680630c86a9991146d549e9"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "d842d91feddde1912facf8c5e2ca51486d2553c69e8a4f32cf1658a4a85f37d3"
+metafile = true
+
+[[files]]
 file = "mods/addonslib-neoforge-1-21-1-1-14.pw.toml"
 hash = "5aada8bc70d126844dae9a1802a24ac91b285f05ad34d7276d2f205f75f9f24a"
 metafile = true
