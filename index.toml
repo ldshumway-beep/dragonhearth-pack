@@ -14,7 +14,7 @@ hash = "0524356102856e2e5cd7f543f47d42082f8b66ede8e0226c246b30437d7abdb3"
 
 [[files]]
 file = "config/dragonhearth_tweaks-common.toml"
-hash = "65c281f5c8b4f06a1521a16d1e727616ec78af34a0791c3105861d99790937f0"
+hash = "6feb3ae4e6a46798904964294c37db3cee5eba650449992dc1b47c896ee998d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -326,7 +326,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonhearth_tweaks-1.4.0.jar"
-hash = "e71471bb3e14b90f7626ca9ae0f511afa7bbd6154beb16623ceb16d8963a0d1c"
+hash = "40abab2c5f78e1bdc2ac4d8e28c06b7b227abd6e94617ade86566aa6395b06ce"
 
 [[files]]
 file = "mods/dungeons-and-taverns-v4-4-4.pw.toml"

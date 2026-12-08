@@ -19,6 +19,6 @@
 	mobs = ["born_in_chaos_v1:door_knight", "born_in_chaos_v1:door_knight_not_despawn"]
 
 [dragons]
-	#When a player dies, Book of Dragons dragons stop being angry at that player.
-	#Trust, familiarity, bond and taming progress are kept. Needs Fauna Engine.
+	#When a player dies, wild Book of Dragons dragons forget that player completely:
+	#anger and taming progress both reset. Tamed dragons are not affected. Needs Fauna Engine.
 	forgiveOnDeath = true
