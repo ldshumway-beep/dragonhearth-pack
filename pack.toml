@@ -1,12 +1,12 @@
 name = "Dragonhearth"
 author = "BlueLaVaa"
-version = "0.1.33"
+version = "0.1.34"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "316ad3a21097e10c3cb9138ed0b5c1a964d44663323e54b0bcbc3546159c8dd0"
+hash = "ba62e4699d116edec29d117f0c69283c70ea4a4b95781ea53dceeb71f961fff3"
 
 [versions]
 minecraft = "1.21.1"

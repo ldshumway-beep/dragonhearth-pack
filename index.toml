@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "74b474b4bab5803a23a5c5333504a2fa777a1083a48863c4f16220636388b2df"
+
+[[files]]
 file = "config/combat_roll/client.json5"
 hash = "5f5c3c0cfdcf590cc0f0b491e0de90e3bb028f0ca4cb7dbe56c5661a9145dd5c"
 
