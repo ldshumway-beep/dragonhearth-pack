@@ -22,3 +22,12 @@
 	#When a player dies, wild Book of Dragons dragons forget that player completely:
 	#anger and taming progress both reset. Tamed dragons are not affected. Needs Fauna Engine.
 	forgiveOnDeath = true
+
+[explorersMap]
+	#Explorer's Map: unexplored land on Xaero's minimap is filled in with a treasure-map style
+	#biome map (water, coasts and biome borders), about 5x the render distance. Off in cave mode.
+	enabled = true
+	#Largest radius in blocks the server will chart for one player.
+	# Default: 2048
+	# Range: 256 ~ 4096
+	maxRadius = 2048
