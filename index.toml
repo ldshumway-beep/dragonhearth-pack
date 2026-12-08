@@ -88,7 +88,7 @@ hash = "fad3d192e10616ad41d27abf4ca2887410d068a08c3dd4675d283711b1417f03"
 
 [[files]]
 file = "config/paxi/datapacks/dragonhearth-sleep.zip"
-hash = "989e6edaeff42344231ecb01cc57b0b254c05097f4f549ae09f487abb8b0f161"
+hash = "beccde6ca53fd6577f64d8023622100b5dd77d30e17b159fe9fe3abe9754700e"
 
 [[files]]
 file = "config/petrichor-client.toml"
