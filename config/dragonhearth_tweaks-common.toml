@@ -11,3 +11,9 @@
 	#Only hostile mobs (zombies, skeletons, modded monsters, bosses...) can become Champions.
 	#Fish, bats, farm animals, pets and villagers always stay normal. Needs the Champions mod.
 	hostileOnly = true
+
+[sunBurn]
+	#Make the mobs listed below burn in daylight like zombies (a helmet protects them).
+	enabled = true
+	#Entity IDs that should burn in the sun.
+	mobs = ["born_in_chaos_v1:door_knight", "born_in_chaos_v1:door_knight_not_despawn"]
