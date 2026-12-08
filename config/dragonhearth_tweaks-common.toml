@@ -17,3 +17,8 @@
 	enabled = true
 	#Entity IDs that should burn in the sun.
 	mobs = ["born_in_chaos_v1:door_knight", "born_in_chaos_v1:door_knight_not_despawn"]
+
+[dragons]
+	#When a player dies, Book of Dragons dragons stop being angry at that player.
+	#Trust, familiarity, bond and taming progress are kept. Needs Fauna Engine.
+	forgiveOnDeath = true
