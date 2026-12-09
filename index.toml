@@ -734,6 +734,11 @@ hash = "9d639cdb23612bc565a5146e8549829c1985879a6eb651c3db93250fcde90ec3"
 metafile = true
 
 [[files]]
+file = "mods/tide.pw.toml"
+hash = "07c001b3f88af26e225327de874027d3ed483c8e3fc9c76268257d8d2eeac78c"
+metafile = true
+
+[[files]]
 file = "mods/twilightforest-1-21-1-4-8-3345-universal.pw.toml"
 hash = "7471238ead845f9f167c8c39010e9d4cd22ad9a895f52ea3907aaa36826b9e45"
 metafile = true
