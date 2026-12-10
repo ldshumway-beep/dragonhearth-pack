@@ -459,6 +459,11 @@ hash = "43e2df3a4b4e3d60c0f3c541eaef78343f503d55931c1bd2ef9cf24c5f714852"
 metafile = true
 
 [[files]]
+file = "mods/joy-of-painting.pw.toml"
+hash = "66d012b123926fc5b11b90cd76b6608026ee1613c3753c92431deeeac8a17c0f"
+metafile = true
+
+[[files]]
 file = "mods/just-poker.pw.toml"
 hash = "bcf59697b10074a782eb9344b05830f93f79167c4462d10345181b02a70fabe5"
 metafile = true
