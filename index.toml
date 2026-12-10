@@ -235,6 +235,16 @@ hash = "fe8a6be3cbdfa133ef7f514ac7b6b6bbbc245b298857817d837900e1804f146a"
 metafile = true
 
 [[files]]
+file = "mods/chalk-chars.pw.toml"
+hash = "9304c8c4b1e895ceed7d1b4849419cefb7c6d1770f025af0ec750833d89bb1a7"
+metafile = true
+
+[[files]]
+file = "mods/chalk.pw.toml"
+hash = "436eb28dcada963d6175a989bc4c5edfae9ff6357aaa22731421ab19b084e1c9"
+metafile = true
+
+[[files]]
 file = "mods/champions-neoforge-21-1-1-7.pw.toml"
 hash = "867175781ac29d3fe7ee49d010b598369ffe5c18763c05b4e701d28db1e800c1"
 metafile = true
@@ -325,8 +335,8 @@ hash = "d9bb945a5632dd8c090569f9888fb0c2a1d05dfdbae741f4c096449e20baec57"
 metafile = true
 
 [[files]]
-file = "mods/dragonhearth_tweaks-1.6.0.jar"
-hash = "0b1acf57d12b579b16d0a1b8848a3b8366570337bea96a290f063960b85b2707"
+file = "mods/dragonhearth_tweaks-1.6.1.jar"
+hash = "98c651d42cf1264308767368f3d5c6242ae3dbf5832bf634836fd940fd46de4c"
 
 [[files]]
 file = "mods/dungeons-and-taverns-v4-4-4.pw.toml"
@@ -371,6 +381,11 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-7-0-3-neoforge.pw.toml"
 hash = "189525fb4a353b93fbf50f211ed5fce5dc7a3624fc1e8303cb94b1703a28253c"
+metafile = true
+
+[[files]]
+file = "mods/friends-and-foes.pw.toml"
+hash = "91831fbd29437ff444ed5287916cd27918ee78192241d5f8d682ed315e6fd297"
 metafile = true
 
 [[files]]

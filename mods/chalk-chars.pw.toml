@@ -1,0 +1,13 @@
+name = "Chalk: Chars"
+filename = "chalk-chars-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YnpOJT0H/versions/xDozkIFm/chalk-chars-1.0.1.jar"
+hash-format = "sha1"
+hash = "0fddad57523e96dc417793c4c5130220193b51c9"
+
+[update]
+[update.modrinth]
+mod-id = "YnpOJT0H"
+version = "xDozkIFm"
