@@ -83,6 +83,10 @@ hash = "38590303ec302deddc59bdd9610173df44d014604118297965d8d8350d7e6c43"
 metafile = true
 
 [[files]]
+file = "config/paxi/datapacks/dragonhearth-charta-recipes.zip"
+hash = "a7a4880f8e2427453932982b2307a4c9fbf9c821f216439e7526d6b15c1230da"
+
+[[files]]
 file = "config/paxi/datapacks/dragonhearth-rarer-dragons.zip"
 hash = "8b4f565984fe00d5aa209a5d80f1ea2993c1b649c61049a676c4a05883fc9a58"
 
