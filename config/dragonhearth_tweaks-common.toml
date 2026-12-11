@@ -32,3 +32,11 @@
 	# Default: 2048
 	# Range: 256 ~ 4096
 	maxRadius = 2048
+
+[dayLength]
+	#How many times longer a day/night cycle lasts than vanilla's 20 minutes (3 = 60-minute days).
+	#Uses NeoForge's built-in day speed, which players' games predict smoothly (no sun or shadow jitter).
+	#1 = vanilla. Applied when the server starts.
+	# Default: 3.0
+	# Range: 1.0 ~ 24.0
+	multiplier = 3.0

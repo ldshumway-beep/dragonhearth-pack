@@ -14,7 +14,7 @@ hash = "0524356102856e2e5cd7f543f47d42082f8b66ede8e0226c246b30437d7abdb3"
 
 [[files]]
 file = "config/dragonhearth_tweaks-common.toml"
-hash = "41654506345493e0e0d38b5435037a9c0e35413db47a02d124975e215fc9ba37"
+hash = "9a27345e45baff2217d221f5fb151d0e5de420de580b8a709d1274e937bfc794"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -92,7 +92,7 @@ hash = "8b4f565984fe00d5aa209a5d80f1ea2993c1b649c61049a676c4a05883fc9a58"
 
 [[files]]
 file = "config/paxi/datapacks/dragonhearth-sleep.zip"
-hash = "dcc56c1414ebe3aaaaabe68eff9632629e0b60fc1642245a91f2185ad2982597"
+hash = "de03189b558a0bc8ee47c936f48e4ca814cc2edc779de49ffa47c55dea54801f"
 
 [[files]]
 file = "config/petrichor-client.toml"
@@ -339,8 +339,8 @@ hash = "d9bb945a5632dd8c090569f9888fb0c2a1d05dfdbae741f4c096449e20baec57"
 metafile = true
 
 [[files]]
-file = "mods/dragonhearth_tweaks-1.7.0.jar"
-hash = "3391904267d46eca9057542dc2ec7c080724f4643461dbeca9631514e25831ee"
+file = "mods/dragonhearth_tweaks-1.8.0.jar"
+hash = "4d20fa31fe6185bdcce4868da0504d94246902411e2145d15b87abb99774ed91"
 
 [[files]]
 file = "mods/dungeons-and-taverns-v4-4-4.pw.toml"
