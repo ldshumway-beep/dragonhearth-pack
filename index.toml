@@ -863,6 +863,11 @@ hash = "ffd2f0ce1787705059cab53a73d6834d63759cda2270465fe0ebbca32f3dd0f6"
 metafile = true
 
 [[files]]
+file = "servers.dat"
+hash = "3e756ce7f3a6268069c6f65fb293e29a463a45000252e759d197511ea3848d2e"
+preserve = true
+
+[[files]]
 file = "shaderpacks/bliss-unstable-96306a9.pw.toml"
 hash = "bee6b1171c75e77f5ab94e0ebb4707d7ed8cc557a6763f0e0a844f086238baa1"
 metafile = true
