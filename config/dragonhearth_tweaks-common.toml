@@ -40,3 +40,13 @@
 	# Default: 3.0
 	# Range: 1.0 ~ 24.0
 	multiplier = 3.0
+
+[starterKit]
+	#Players can type /kit to get a starter kit.
+	enabled = true
+	#Real-time minutes a player must wait between kits.
+	# Default: 20
+	# Range: 0 ~ 10080
+	cooldownMinutes = 20
+	#Items in the kit, as "namespace:item count".
+	items = ["minecraft:stone_sword 1", "minecraft:leather_helmet 1", "minecraft:leather_chestplate 1", "minecraft:leather_leggings 1", "minecraft:leather_boots 1", "minecraft:bread 16", "minecraft:cooked_beef 8"]
