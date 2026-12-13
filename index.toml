@@ -763,6 +763,11 @@ hash = "07c001b3f88af26e225327de874027d3ed483c8e3fc9c76268257d8d2eeac78c"
 metafile = true
 
 [[files]]
+file = "mods/too-fast.pw.toml"
+hash = "55aaca9051d8cfa410ea006e9f9b771acb395a48d49ef9f7547e981275da7254"
+metafile = true
+
+[[files]]
 file = "mods/twilightforest-1-21-1-4-8-3345-universal.pw.toml"
 hash = "7471238ead845f9f167c8c39010e9d4cd22ad9a895f52ea3907aaa36826b9e45"
 metafile = true
