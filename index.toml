@@ -339,8 +339,8 @@ hash = "d9bb945a5632dd8c090569f9888fb0c2a1d05dfdbae741f4c096449e20baec57"
 metafile = true
 
 [[files]]
-file = "mods/dragonhearth_tweaks-1.10.0.jar"
-hash = "4a0c8536b8f86eac12f240a548ce0d41473f028cb93db76b402bfdbafcf592fe"
+file = "mods/dragonhearth_tweaks-1.11.0.jar"
+hash = "a378733fade1ffcccb1186753e8a6a07b9439594beeffa0913a2eda52a469d2c"
 
 [[files]]
 file = "mods/dungeons-and-taverns-v4-4-4.pw.toml"
