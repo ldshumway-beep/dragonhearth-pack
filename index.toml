@@ -119,6 +119,11 @@ file = "defaultconfigs/ftbessentials-server.snbt"
 hash = "badb42e0907079fe1b7430f8ebfc1c0f9130484e66f20f147d9c89e865c8fea9"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "3f8e0a6e37e4ad5c517cd321cb3d106b76694d29d6990af4da0d39387cce7e46"
+metafile = true
+
+[[files]]
 file = "mods/accessories-compat-layer.pw.toml"
 hash = "77cfd34e2baa620cf28e8f538bf82fd5213934ecd680630c86a9991146d549e9"
 metafile = true
@@ -353,6 +358,11 @@ hash = "38b93342b867f8bd95912426683fdb640f10ea27b170c7565439301f4e5820fc"
 metafile = true
 
 [[files]]
+file = "mods/ears.pw.toml"
+hash = "04b51301958940070b33a8c1057467cdc8c069aae4793c07f7669df36e4b2efa"
+metafile = true
+
+[[files]]
 file = "mods/enough-folders.pw.toml"
 hash = "a57cd6b2f303b8aaf0eeca6438bc08152427f1ed73d188c4457db612e129eb80"
 metafile = true
@@ -390,6 +400,11 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-7-0-3-neoforge.pw.toml"
 hash = "189525fb4a353b93fbf50f211ed5fce5dc7a3624fc1e8303cb94b1703a28253c"
+metafile = true
+
+[[files]]
+file = "mods/figura.pw.toml"
+hash = "649c1db0fb337c4a4cca958ebf04e175dcd178ee92e9c404e1ed175c7f5cda83"
 metafile = true
 
 [[files]]

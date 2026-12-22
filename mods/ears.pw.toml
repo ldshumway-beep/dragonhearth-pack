@@ -1,0 +1,8 @@
+name = "Ears"
+filename = "ears-buzz-neoforge-2.2.1-c.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mfzaZK3Z/versions/h496H0Wu/ears-buzz-neoforge-2.2.1-c.jar"
+hash-format = "sha1"
+hash = "fac0c7b1e8c9d8e13b38d93a590c62883fc3ae82"
