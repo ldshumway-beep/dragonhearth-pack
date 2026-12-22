@@ -868,6 +868,51 @@ hash = "0bdf49f92448af23e82ea6c8f6bc4fb213b714faa4073a5a0a23f39517e7f811"
 metafile = true
 
 [[files]]
+file = "resourcepacks/bare-bones.pw.toml"
+hash = "459b8d266fc426885929a75f894121756e01d4e31333a213b9c08ea95a1ca3c5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-leaves.pw.toml"
+hash = "5b70810b46fd378031db71585599311a22ec4c447441f3cfb2e4f380195c8ebb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/default-dark-mode.pw.toml"
+hash = "77c115513170e33cd79e42da8c147e44a5bbcfc8951cc7971f0bf2e03eacdeb3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/faithful-32x.pw.toml"
+hash = "5a7256b6f7bea83b54ff7fba04cd47319f5d306bf3eaaff33e3c3f58a395234c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/faithful-64x.pw.toml"
+hash = "36ed01db1d5ef7deb8e1867f34be1516b558e4ae015dd4aaa8e1c5c61166decd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops.pw.toml"
+hash = "60be259248165d238a68e9aa6ba378de29b183ad0c77d4d59da182e860208cbd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fast-better-grass.pw.toml"
+hash = "54be1529381e99b31ad1194d574e3de966465d4beb346502d69205988c3a0886"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-on-fire.pw.toml"
+hash = "87ae73f99dc48bf831baa41c13eb32083af667fc8b925c60c94dd14bb5c57141"
+metafile = true
+
+[[files]]
+file = "resourcepacks/new-glowing-ores.pw.toml"
+hash = "c4a687c06037ae7727ca91d49395c8b62bc0e5da07fd9f609bc917ed063a0fe1"
+metafile = true
+
+[[files]]
 file = "resourcepacks/xaeros-map-frame-frilled.pw.toml"
 hash = "254f78a17d0fa734570140d557fd2b21123d8233e8c1490a57255e34b4bb570a"
 metafile = true
