@@ -908,8 +908,18 @@ hash = "5b70810b46fd378031db71585599311a22ec4c447441f3cfb2e4f380195c8ebb"
 metafile = true
 
 [[files]]
+file = "resourcepacks/cartoon.pw.toml"
+hash = "907b3ca07ffd0d4b493f3795f0d56d695ab55eec3f634995a38d7b0232ff5b55"
+metafile = true
+
+[[files]]
 file = "resourcepacks/default-dark-mode.pw.toml"
 hash = "77c115513170e33cd79e42da8c147e44a5bbcfc8951cc7971f0bf2e03eacdeb3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/excalibur.pw.toml"
+hash = "6743127c68c2655c000e13b88729a1e0d0cdb8a77ffb18f346dba1e327de5c07"
 metafile = true
 
 [[files]]
@@ -933,8 +943,18 @@ hash = "54be1529381e99b31ad1194d574e3de966465d4beb346502d69205988c3a0886"
 metafile = true
 
 [[files]]
+file = "resourcepacks/jicklus.pw.toml"
+hash = "975c37bbab005ab6c50c7c4bcf22a1da623938e83c27afd8348aa375c611e5d2"
+metafile = true
+
+[[files]]
 file = "resourcepacks/low-on-fire.pw.toml"
 hash = "87ae73f99dc48bf831baa41c13eb32083af667fc8b925c60c94dd14bb5c57141"
+metafile = true
+
+[[files]]
+file = "resourcepacks/majestica.pw.toml"
+hash = "d8804cc555c462a45838f520d17547b13e796a48e290165421d95ab026993cdf"
 metafile = true
 
 [[files]]
@@ -945,6 +965,16 @@ metafile = true
 [[files]]
 file = "resourcepacks/patrix-32x.pw.toml"
 hash = "80299743975068a9ca8fd3c15caddb988018645773dcd0f09a975244fd29bb57"
+metafile = true
+
+[[files]]
+file = "resourcepacks/penumbra.pw.toml"
+hash = "4d8550782a682b4546cc3b80348a39d1485d92e97ce333fee58d59565e08d5c4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/soartex-grove.pw.toml"
+hash = "e3622bc55da7fc6c671ebb9bfb08d3fc60fa7ca54e18f0e4c3b3628d836b94d5"
 metafile = true
 
 [[files]]

@@ -1,0 +1,8 @@
+name = "Cartoon Texture Pack"
+filename = "cartoon-texture-pack-1.0.11.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/I8Wm3eT9/versions/KHKFUGdZ/Cartoon%20Texture%20Pack.zip"
+hash-format = "sha1"
+hash = "68b8446b80c9be9d08f246e7f9352ae9add5c393"

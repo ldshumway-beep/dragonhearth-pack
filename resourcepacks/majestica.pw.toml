@@ -1,0 +1,8 @@
+name = "Majestica"
+filename = "majestica-1.3.6-32x.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/as1NtCKY/versions/mk4TBmjE/Majestica%201.21.X%2032x32.zip"
+hash-format = "sha1"
+hash = "ed9c4b503605c6fc63236aaf13d465cc50f2f5e2"

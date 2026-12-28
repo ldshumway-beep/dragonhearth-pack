@@ -1,0 +1,8 @@
+name = "Penumbra"
+filename = "penumbra-1.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/z3PckmqA/versions/F7rppg5X/ra64-penumbra-1-4.zip"
+hash-format = "sha1"
+hash = "4459cdc2c1da81aaea06dcc04d02f8ea720ca54d"
