@@ -883,6 +883,21 @@ hash = "0bdf49f92448af23e82ea6c8f6bc4fb213b714faa4073a5a0a23f39517e7f811"
 metafile = true
 
 [[files]]
+file = "resourcepacks/3d-default.pw.toml"
+hash = "f776808a784f59aef4c5d6a785858993bffc7684f80f2d2925b8122c6110f7ac"
+metafile = true
+
+[[files]]
+file = "resourcepacks/alacrity.pw.toml"
+hash = "a06868938840a0c9c6f350fb5fa9fc2b32237adb3bcde176c1c5c072a1a34031"
+metafile = true
+
+[[files]]
+file = "resourcepacks/ashen-16x.pw.toml"
+hash = "b69b7f936e92f23606f25e4e97884018e6d66f0a188921318b4da571bfe45201"
+metafile = true
+
+[[files]]
 file = "resourcepacks/bare-bones.pw.toml"
 hash = "459b8d266fc426885929a75f894121756e01d4e31333a213b9c08ea95a1ca3c5"
 metafile = true
@@ -925,6 +940,16 @@ metafile = true
 [[files]]
 file = "resourcepacks/new-glowing-ores.pw.toml"
 hash = "c4a687c06037ae7727ca91d49395c8b62bc0e5da07fd9f609bc917ed063a0fe1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/patrix-32x.pw.toml"
+hash = "80299743975068a9ca8fd3c15caddb988018645773dcd0f09a975244fd29bb57"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vanilla-experience-plus.pw.toml"
+hash = "f7a031550f7f07cff2e17ec7064b7e6d5bb029f8c862b0deb3005029b6d12731"
 metafile = true
 
 [[files]]

@@ -1,0 +1,8 @@
+name = "3D Default"
+filename = "3D-Default-1.16.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5aPp18Lx/versions/ii4vkhQ0/3D%20Default%201.20%2B%20v1.16.0.zip"
+hash-format = "sha1"
+hash = "a822fd6ecc25fd6e04ede9c2ace414547677258f"

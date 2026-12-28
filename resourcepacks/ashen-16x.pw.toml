@@ -1,0 +1,8 @@
+name = "Ashen 16x"
+filename = "Ashen_16x-1.18.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LSmohupN/versions/wdeFcK4V/Ashen_16x.zip"
+hash-format = "sha1"
+hash = "103fd85b6fb9117ef60c2d86a9919c2fcc60700f"

@@ -1,0 +1,8 @@
+name = "Vanilla Experience+"
+filename = "Vanilla-Experience-Plus-v2.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8bf2GogI/versions/GZpaavBa/%C2%A76%C2%A7lVanilla%20Experience%2B%C2%A70.zip"
+hash-format = "sha1"
+hash = "25692aced86a82d232d265a61bb039745c02a999"
