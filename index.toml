@@ -174,6 +174,11 @@ hash = "09a587af012aaf444805f098176fa5c4c41eb481015b29706165ba291efc7957"
 metafile = true
 
 [[files]]
+file = "mods/autoswap.pw.toml"
+hash = "dcb6cced1fcfb910bdfb3c2ee19a78bdec3e5fb468b07a1aca22fd552d9d9c61"
+metafile = true
+
+[[files]]
 file = "mods/azurelib-neo-1-21-1-3-2-8.pw.toml"
 hash = "3164d1f98c36d1dda7dac383bd47a381980bef39cc2daddda3ddad7b8ee52d86"
 metafile = true
@@ -503,6 +508,11 @@ hash = "66d012b123926fc5b11b90cd76b6608026ee1613c3753c92431deeeac8a17c0f"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-resources.pw.toml"
+hash = "b5e5cc5e0148c9cfb821d74d9d0147d0a2550aaafe4252339400788add449bf3"
+metafile = true
+
+[[files]]
 file = "mods/just-poker.pw.toml"
 hash = "bcf59697b10074a782eb9344b05830f93f79167c4462d10345181b02a70fabe5"
 metafile = true
@@ -510,6 +520,11 @@ metafile = true
 [[files]]
 file = "mods/kiwi.pw.toml"
 hash = "f865066224778c0561b25e19043067fc65177a0f59b76d4ff9483a8f8975b355"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "c5056f4d15ce00269bb0555bb68ae5ec766b9b02fe44b9d0518b837d2401021f"
 metafile = true
 
 [[files]]
@@ -720,6 +735,11 @@ metafile = true
 [[files]]
 file = "mods/simplebackups-1-21-4-0-21.pw.toml"
 hash = "e51b65211b4455f5f1eaa5e531254113eff035e607dadcdc356369bc46921646"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "c09806ef5351e665f8580abbf39fe543052ddfd0be8218de06b07d3f4c55fc50"
 metafile = true
 
 [[files]]
