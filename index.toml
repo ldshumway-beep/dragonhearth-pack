@@ -225,11 +225,6 @@ hash = "f6acaf28be677f53700772c6bcc5ad65cfdf81ca9e19bad2ee4bd19d64cba36f"
 metafile = true
 
 [[files]]
-file = "mods/caravan-1-0-4.pw.toml"
-hash = "617787b4e2110db177197d72f25b79b2d5eaba078a66ba5f675e612377881d60"
-metafile = true
-
-[[files]]
 file = "mods/cataclysm-compat-1-21-1-1-0-2.pw.toml"
 hash = "a0cc178a906f4e0235d512240d660c4534b2045b51603aa1799baf540214b842"
 metafile = true
