@@ -22,19 +22,15 @@ hash = "092140b769cceafc571ad3f68396326ae6bee88c162f9fcfd660654e09c93919"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "30582d7a876715cca1928b51740da7c9c9a532d168edc0339aed887be7d534ca"
+hash = "d7368dffdaa9115d6dcc9efb7b59c864ceb446b500c105811ace5ceb9b44a261"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bosses.snbt"
-hash = "513d95506c50b45714411e46177f571385dee472a3ed0250ea21324cca190ebc"
+hash = "6bc5580671993cd1e70eb8efa45cc6084f1577b2c9cdaca33e2bc9a79f49c962"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/caves.snbt"
-hash = "c95cff512a4e0194b37d8c5989497e81f941606f53846f7e37540ae7e905a580"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/colony.snbt"
-hash = "6519f212d1aefdfa12ce0c56aeee250ccc50a59a606ddc73af10bd2bc1fb502f"
+hash = "6d8e781bc135c9d9cb0de0387ff197fe19ed8372068b75145c54c252b73a1bbb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -46,7 +42,7 @@ hash = "390000c83aa02bfd2b22446579979ea30de9d3431355fe203dda06c0c24362eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/explore.snbt"
-hash = "26d31e2c671917e4f6788ba739dccf2bbee097d0083d3dc3ad118018c86ae4ee"
+hash = "c975106fb3626fe0fe44b6389e6804a32611fc478266da354b80595ffed6824f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
@@ -54,7 +50,7 @@ hash = "b38cd68314d62cb844e9c51e8dd73e246aacb4b628dbe1f75b30d1f532be3f67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "cbc6a79fea690e54601b4e0d6d56e61ce564584bab64fccb91d153dbf2b8db3b"
+hash = "340920dfa522b313f479d68b20c29a7565c67e0dc5b5960d6198f7d9686be5fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecraft.snbt"
@@ -62,7 +58,7 @@ hash = "a3d25a9d2d36807c8f0dae22de86042dfeaf2de6e5979f3ef8c0bd782311b4bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight.snbt"
-hash = "2af2c00ec0c516a3139a69f83cba7af1243b78d73b21fa453582c6cc5c908fa5"
+hash = "39383dbc153c7ccf51ae3da980e2b8fa2252c8420fa5ccd72c3b00175c033cfd"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -70,7 +66,7 @@ hash = "3b6e953cdca7978d8aa6f83545fe2b4dca3186d80712e9822fb4fac299602f99"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c240fd1670efcee0cacbed9942e5a9226578968d38bc151951349072b331e5bf"
+hash = "9a526c0f55e466b5a6e03ffff7f7cd0d6e7b4e11bf2ce72ea0a7686943739b17"
 
 [[files]]
 file = "config/iris.properties"
@@ -204,11 +200,6 @@ hash = "ff8d84e34764134dd27fd56a7e5731aa6e5b16d0bdc797716c80f25a7c4f529d"
 metafile = true
 
 [[files]]
-file = "mods/blockui-1-0-212-1-21-1-snapshot.pw.toml"
-hash = "edd2c6061b3d6de42f28ec7074819c3c655992455bb52c798586a07ad5734cad"
-metafile = true
-
-[[files]]
 file = "mods/bomd-neoforge-1-21-1-3-3.pw.toml"
 hash = "2bd75ae9441e18c7cff1a34bf69d8799dcc9fc105b595e933047606d01c5752d"
 metafile = true
@@ -309,11 +300,6 @@ hash = "c6ed584bfb7a92e4981d205b8aa74251f7c7b2cf9badf10e4bd5e34b423f75fb"
 metafile = true
 
 [[files]]
-file = "mods/createcolonies-2-0-7.pw.toml"
-hash = "aac27bd8765f6db186b8954f600b323522637913077397841b44080468fe3145"
-metafile = true
-
-[[files]]
 file = "mods/createdeco-2-1-3.pw.toml"
 hash = "fc118c4f063bf7b44d44c7c27187f0945121bcc24bfd9ed84754e424705cec5b"
 metafile = true
@@ -346,11 +332,6 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons-3-3-3-1-21-1-fabric-neoforge.pw.toml"
 hash = "c390e39f66c031748668cd8fb5e3bba0db23249a0181a8786cf3b18d596b720a"
-metafile = true
-
-[[files]]
-file = "mods/domum-ornamentum-1-0-237-snapshot-main.pw.toml"
-hash = "d9bb945a5632dd8c090569f9888fb0c2a1d05dfdbae741f4c096449e20baec57"
 metafile = true
 
 [[files]]
@@ -618,26 +599,6 @@ hash = "b825b6c11da49485d17573ea53a1fa0f0b38e8689dbed55f9ffd149a4dd15f14"
 metafile = true
 
 [[files]]
-file = "mods/minecolonies-1-1-1420-1-21-1.pw.toml"
-hash = "3c825d3a81e3eb97b5dddb8de8f27e02ef46c2a92c5dcbeb30a3c77ef7362d68"
-metafile = true
-
-[[files]]
-file = "mods/minecolonies-compatibility-1-21-1-3-61.pw.toml"
-hash = "0740f7a6fe267458bb8e3215945b8646f8720ff0dd8ab117fe29f735da6d08e3"
-metafile = true
-
-[[files]]
-file = "mods/minecolonies-mages-v2-3-neoforge-1-21-1.pw.toml"
-hash = "d68e3813e80d3f390cad9161330461d6e7180c69a9c17777bc4897f7fd812705"
-metafile = true
-
-[[files]]
-file = "mods/minecolonies-tweaks-1-21-1-3-34.pw.toml"
-hash = "eb5f548b4048330cab2133d81a27b00777cf96d1f6415a56c74e378844d2b504"
-metafile = true
-
-[[files]]
 file = "mods/modernfix-neoforge-5-27-27-mc1-21-1.pw.toml"
 hash = "edf0fb348125cd88701f03bf5369b9f695c8ae3a316c83543a3ce22451ef6534"
 metafile = true
@@ -665,11 +626,6 @@ metafile = true
 [[files]]
 file = "mods/muchmoredungeons-neoforge-1-21-1-2-0-1.pw.toml"
 hash = "1360b91ccbba54d7fab1ab51591d53c26f3864ac832d1e658e3923fb16e96be6"
-metafile = true
-
-[[files]]
-file = "mods/multipiston-1-2-58-1-21-1.pw.toml"
-hash = "bc7adc385ba44b4409d433d06d98470dbec3f0e07704d508ae6b89e04dac29d7"
 metafile = true
 
 [[files]]
@@ -775,11 +731,6 @@ metafile = true
 [[files]]
 file = "mods/sparsestructures-neoforge-1-21-1-3-0.pw.toml"
 hash = "2582e2bc2fc18faa558fb2b31f57f80750def5e657611342412772fb32e7f79e"
-metafile = true
-
-[[files]]
-file = "mods/structurize-1-0-839-1-21-1.pw.toml"
-hash = "93a3a036261968279604acaeb823a91ae159c3715e9ec7b5532dcb232fa8b6b2"
 metafile = true
 
 [[files]]
