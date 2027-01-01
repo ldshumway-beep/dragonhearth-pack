@@ -91,10 +91,6 @@ file = "config/paxi/datapacks/dragonhearth-sleep.zip"
 hash = "de03189b558a0bc8ee47c936f48e4ca814cc2edc779de49ffa47c55dea54801f"
 
 [[files]]
-file = "config/petrichor-client.toml"
-hash = "d4f1dafa2be55c7cd2169d6cda98199c0c8319f3bf3be5c20515d84efca37206"
-
-[[files]]
 file = "config/sophisticatedbackpacks-server.toml"
 hash = "0b5161c5f3d3dab23b8daf31e210ae262173cc032600e19ac508a42ecd1037ce"
 
@@ -661,11 +657,6 @@ metafile = true
 [[files]]
 file = "mods/paxi-1-21-1-neoforge-5-1-3.pw.toml"
 hash = "d22354f68794fc380ee261c169bf807f2b02dd5998df6e2b95d768e9c487d63f"
-metafile = true
-
-[[files]]
-file = "mods/petrichor-neoforge-1-21-1-1-7-0.pw.toml"
-hash = "5414ae7ee94b29dc29cb4eb21b1893d151343969acdf98832b7638b1f7046638"
 metafile = true
 
 [[files]]
