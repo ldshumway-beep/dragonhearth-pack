@@ -170,11 +170,6 @@ hash = "09a587af012aaf444805f098176fa5c4c41eb481015b29706165ba291efc7957"
 metafile = true
 
 [[files]]
-file = "mods/autoswap.pw.toml"
-hash = "dcb6cced1fcfb910bdfb3c2ee19a78bdec3e5fb468b07a1aca22fd552d9d9c61"
-metafile = true
-
-[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "32dc8558a9423b4fbf6da613f0fd04ec1430b7806ace94b76def369295ad4603"
 metafile = true
